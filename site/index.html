@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Diffusion Language Models · Research Survey</title>
+    <meta name="description" content="Explore AIDAS Lab’s curated survey of diffusion language model research, from core methods to inference, multimodal models, and applications.">
+    <meta name="theme-color" content="#f7f5fb">
+    <link rel="icon" type="image/png" href="./assets/icon.png">
+    <link rel="stylesheet" href="./app.css">
+    <script defer src="./catalog.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#library">Skip to the paper library</a>
+    <header class="topbar">
+      <div class="frame topbar-inner">
+        <a class="brand" href="./">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>Diffusion Language Models</span>
+        </a>
+        <nav class="page-nav" aria-label="Main navigation">
+          <a href="#research-map">Research map</a>
+          <a href="#library">Library</a>
+          <a href="#resources">Resources</a>
+        </nav>
+        <a class="repo-link" href="https://github.com/AIDASLab/Awesome-Diffusion-LLM">GitHub</a>
+      </div>
+    </header>
+    <main>
+      <div class="opening">
+        <section class="frame hero" aria-labelledby="site-title">
+          <div class="hero-copy">
+            <p class="lab"><a href="https://github.com/AIDASLab">AIDAS Lab</a> research survey</p>
+            <h1 id="site-title">Diffusion language <span>models.</span></h1>
+            <p class="intro">A curated guide to language generation through diffusion, from foundational methods to faster decoding, reasoning, and multimodal models.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#library">Explore papers</a>
+              <a class="button secondary" href="#research-map">Browse topics</a>
+            </div>
+          </div>
+          <figure class="hero-visual">
+            <img src="./assets/denoising.webp" width="1440" height="960" alt="Scattered particles form an orderly grid of violet tiles, illustrating denoising." fetchpriority="high">
+            <figcaption><span>Noise</span><span>Denoised tokens</span></figcaption>
+          </figure>
+        </section>
+        <div class="frame overview">
+          <dl class="metrics" aria-label="Survey at a glance">
+            <div><dt>Distinct works</dt><dd id="paper-count">—</dd></div>
+            <div><dt>Research areas</dt><dd id="area-count">—</dd></div>
+            <div><dt>Publication years</dt><dd id="year-span">—</dd></div>
+          </dl>
+          <p class="update" id="update"></p>
+        </div>
+      </div>
+
+      <section class="frame content-section" id="research-map" aria-labelledby="map-title">
+        <div class="section-heading">
+          <h2 id="map-title">Research map</h2>
+          <p>Choose a research area to explore its papers and subtopics.</p>
+        </div>
+        <div class="map-grid" id="map-grid"></div>
+      </section>
+
+      <section class="library-section" id="library" aria-labelledby="library-title">
+        <div class="frame content-section">
+          <div class="section-heading">
+            <h2 id="library-title">Paper library</h2>
+            <p>Search titles and research notes, or narrow the collection by topic, year, and venue.</p>
+          </div>
+          <div class="library">
+            <aside class="filters" aria-label="Library filters">
+              <div class="filter-heading"><h3>Filters</h3><button id="clear" type="button">Clear all</button></div>
+              <label for="area">Research area</label>
+              <select id="area"><option value="">All areas</option></select>
+              <label for="topic">Subtopic</label>
+              <select id="topic"><option value="">All subtopics</option></select>
+              <div class="filter-pair">
+                <div><label for="year">Year</label><select id="year"><option value="">All years</option></select></div>
+                <div><label for="venue">Venue</label><select id="venue"><option value="">All venues</option></select></div>
+              </div>
+              <label class="check" for="code"><input id="code" type="checkbox"> Has code</label>
+            </aside>
+            <div class="results">
+              <div class="tool-row">
+                <label class="search">
+                  <span class="search-icon" aria-hidden="true"></span>
+                  <span class="sr-only">Search the paper library</span>
+                  <input type="search" id="search" placeholder="Search papers, keywords, or arXiv IDs…" autocomplete="off">
+                </label>
+                <label class="sort">
+                  <span class="sr-only">Sort papers</span>
+                  <select id="sort">
+                    <option value="newest">Newest first</option>
+                    <option value="oldest">Oldest first</option>
+                    <option value="title">Title A–Z</option>
+                  </select>
+                </label>
+              </div>
+              <p class="scope-note" id="scope-note" hidden></p>
+              <p class="result-status" id="status" role="status" aria-live="polite">Loading papers…</p>
+              <noscript><p><a href="https://github.com/AIDASLab/Awesome-Diffusion-LLM#readme">Read the complete catalog on GitHub.</a></p></noscript>
+              <ul class="paper-list" id="paper-list" aria-label="Papers"></ul>
+              <nav class="pagination" id="pagination" aria-label="Result pages"></nav>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="frame content-section" id="resources" aria-labelledby="resources-title">
+        <div class="section-heading">
+          <h2 id="resources-title">Resources</h2>
+          <p>Project pages, model releases, and introductions from the survey.</p>
+        </div>
+        <ul class="resource-grid" id="resource-list"></ul>
+      </section>
+    </main>
+    <footer>
+      <div class="frame footer-inner">
+        <span>Curated by <a href="https://github.com/AIDASLab">AIDAS Lab</a></span>
+        <a href="https://github.com/AIDASLab/Awesome-Diffusion-LLM">Contribute on GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>

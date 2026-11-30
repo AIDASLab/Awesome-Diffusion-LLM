@@ -7,6 +7,8 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 
 > Last major update: November 2026 — added 235 papers through Nov 30, verified venues and first-submission dates, and revised paper remarks.
 
+[Browse the interactive paper catalog](https://aidaslab.github.io/Awesome-Diffusion-LLM/)
+
 ---
 
 ## ⚙️ Framework (Taxonomy)
