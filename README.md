@@ -5,7 +5,7 @@
 
 A comprehensive and structured list of research papers about **Large-Language-Diffusion-Models (dLLMs)**.
 
-> Last major update: November 2026 — added 235 papers through Nov 30, verified venues and first-submission dates, and revised paper remarks.
+> Last major update: December 2026 — added 162 papers and updated 106 existing paper venues through Dec 22.
 
 [Browse the interactive paper catalog](https://aidaslab.github.io/Awesome-Diffusion-LLM/)
 
@@ -57,6 +57,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 📝 Survey & Perspective Papers
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [Representing Text for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.08555) | 2026.12 | Arxiv | Surveys continuous text representations for diffusion training, generation, and decoding |
 | [Diffusion Language Models: Foundations and Frontiers of Non-Autoregressive Language Generation](https://aclanthology.org/2026.aacl-tutorials.6/) | 2026.11 | AACL Tutorial | Introduces text diffusion formulations, training, and inference for NLP researchers |
 | [Continuous-Space Diffusion and Flow Language Models: A Survey](https://www.preprints.org/manuscript/202611.1395) | 2026.11 | Preprints.org | Surveys latent representations, generative transitions, and readouts for text |
 | [How To Build A Modern Diffusion Language Model](https://arxiv.org/abs/2610.33391) | 2026.10 | Arxiv | Explains practical decisions in building modern diffusion language models |
@@ -83,17 +84,21 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 2.1 Discrete & Masked Diffusion
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [Joint Discrete Diffusion](https://arxiv.org/abs/2612.29437) | 2026.12 | ICLR | Models joint missing-token distributions with lightweight conditional random fields |
+| [Don't Restart the Loop: Carrying State in Looped Diffusion Language Models](https://arxiv.org/abs/2612.24815) | 2026.12 | Arxiv | Carries hidden states across denoising steps and recurrent loop iterations |
+| [Teaching Masked Diffusion Language Models to Say Nothing](https://arxiv.org/abs/2612.16095) | 2026.12 | Arxiv | Trains a null token to abstain within fixed masked templates |
+| [Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling](https://arxiv.org/abs/2612.05460) | 2026.12 | Arxiv | Combines absorbing-mask diffusion with bidirectional RWKV recurrence for long-context generation |
 | [On the Importance of Hidden-State Refinement in Masked Diffusion Language Models](https://arxiv.org/abs/2611.32416) | 2026.11 | Arxiv | Cross-step hidden-state refinement |
 | [Empowering Masked Diffusion Models to Self-Correct with Leave-One-Out Transformers](https://arxiv.org/abs/2611.19127) | 2026.11 | NeurIPS | Improves leave-one-out denoisers and reduces masked diffusion loss variance |
 | [Clover-35B-A3B-Preview Technical Report](https://arxiv.org/abs/2611.24636) | 2026.11 | Arxiv | Introduces a sparse 35B diffusion language model with a thinking mode |
 | [dLoop: Looped Diffusion Language Models via Recurrent Latent Refinement](https://arxiv.org/abs/2611.26275) | 2026.11 | Arxiv | Looped latent refinement |
-| [Know When to Hold 'em: Correct-Token Retention in Uniform-State Diffusion Language Models](https://arxiv.org/abs/2610.01275) | 2026.10 | Arxiv | Trains uniform denoisers to retain correct tokens during iterative revision |
-| [ALoDLM: Adaptively Looped Diffusion Language Models](https://arxiv.org/abs/2610.04198) | 2026.10 | Arxiv | Adaptive recurrent architecture |
-| [Trust but Verify: Designing Region-Inhomogeneous Forward Dynamics for Discrete Diffusion](https://arxiv.org/abs/2610.22380) | 2026.10 | Arxiv | Uses different corruption rates for observed and missing tokens |
+| [Know When to Hold 'em: Correct-Token Retention in Uniform-State Diffusion Language Models](https://arxiv.org/abs/2610.01275) | 2026.10 | ICLR | Trains uniform denoisers to retain correct tokens during iterative revision |
+| [ALoDLM: Adaptively Looped Diffusion Language Models](https://arxiv.org/abs/2610.04198) | 2026.10 | ICLR | Adaptive recurrent architecture |
+| [Trust but Verify: Designing Region-Inhomogeneous Forward Dynamics for Discrete Diffusion](https://arxiv.org/abs/2610.22380) | 2026.10 | NeurIPS Workshop | Uses different corruption rates for observed and missing tokens |
 | [Multi-Stream Residual Computation in Diffusion Language Models](https://arxiv.org/abs/2610.18407) | 2026.10 | Arxiv | Routes token roles across separate residual streams during denoising |
 | [Breaking Diffusion: Parallel Reasoning with Draft Refinement](https://arxiv.org/abs/2610.26542) | 2026.10 | Arxiv | Uniform corruption, draft refinement |
-| [Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models](https://arxiv.org/abs/2610.25723) | 2026.10 | Arxiv | Context-adaptive joint denoising |
-| [Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks](https://arxiv.org/abs/2610.28543) | 2026.10 | Arxiv | Represents partial uncertainty as evolving candidate sets at each token position |
+| [Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models](https://arxiv.org/abs/2610.25723) | 2026.10 | ICLR | Context-adaptive joint denoising |
+| [Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks](https://arxiv.org/abs/2610.28543) | 2026.10 | ICLR | Represents partial uncertainty as evolving candidate sets at each token position |
 | [Hierarchical Masked Diffusion Language Models](https://arxiv.org/abs/2610.29255) | 2026.10 | Arxiv | Hierarchical masked diffusion |
 | [Looped Uniform Diffusion Language Models](https://arxiv.org/abs/2610.30066) | 2026.10 | Arxiv | Looped uniform diffusion |
 | [Birth, Death and Diff: Insertion-Based Sequence Generation with Corrections](https://arxiv.org/abs/2610.34310) | 2026.10 | Arxiv | Insertion and deletion |
@@ -106,13 +111,20 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Circuit Hypernetworks for Quantum-Augmented Diffusion Language Models](https://arxiv.org/abs/2609.24657) | 2026.09 | Arxiv | Synthesizes token-specific quantum circuits within a masked diffusion model |
 | [Less Uniform Discrete Diffusion is More Powerful and Scalable](https://arxiv.org/abs/2609.35817) | 2026.09 | EMNLP | Changes the uniform corruption process to improve discrete diffusion scaling |
 | [Learning to Re-Draft: A Variational Stackelberg Game for Discrete Diffusion](https://arxiv.org/abs/2609.35166) | 2026.09 | Arxiv | Learns a semantic corruption process through a variational Stackelberg game |
-| [E-MoE: Enhanced Mixture-of-Experts for Non-Factorized Diffusion Language Models](https://arxiv.org/abs/2609.37533) | 2026.09 | Arxiv | Models parallel token dependencies through a non-factorized mixture of experts |
-| [Time-Anchored Diffusion Language Models: Latent-Space Caching for Fast Generation](https://arxiv.org/abs/2609.37924) | 2026.09 | Arxiv | Learns time-conditioned latent anchors for reuse during generation |
-| [On Trajectory-Aware Training for Masked Diffusion Language Models](https://arxiv.org/abs/2609.37974) | 2026.09 | Arxiv | Trains on model-generated denoising trajectories with differentiable updates |
-| [Alpha Diffusion Language Models: Factorization Alone Is Not the Problem](https://arxiv.org/abs/2609.38066) | 2026.09 | Arxiv | Replaces tokenwise cross-entropy with a sequence-level alpha loss |
+| [E-MoE: Enhanced Mixture-of-Experts for Non-Factorized Diffusion Language Models](https://arxiv.org/abs/2609.37533) | 2026.09 | ICLR | Models parallel token dependencies through a non-factorized mixture of experts |
+| [Time-Anchored Diffusion Language Models: Latent-Space Caching for Fast Generation](https://arxiv.org/abs/2609.37924) | 2026.09 | ICLR | Learns time-conditioned latent anchors for reuse during generation |
+| [On Trajectory-Aware Training for Masked Diffusion Language Models](https://arxiv.org/abs/2609.37974) | 2026.09 | ICLR | Trains on model-generated denoising trajectories with differentiable updates |
+| [Alpha Diffusion Language Models: Factorization Alone Is Not the Problem](https://arxiv.org/abs/2609.38066) | 2026.09 | ICLR | Replaces tokenwise cross-entropy with a sequence-level alpha loss |
 | [Acceleration of Diffusion Language Model through Discrete Average Generator](https://arxiv.org/abs/2609.38364) | 2026.09 | Arxiv | Learns average continuous-time Markov generators to reduce sampling steps |
 | [InfoDLM: an Information-Adaptive Framework for Discrete Diffusion Language Model Pretraining](https://proceedings.mlr.press/v306/jing26g.html) | 2026.09 | ICML | Learns an information-gain masking policy during discrete diffusion pretraining |
-| [LLaDA MoE v2: Scaling Mixture-of-Experts Diffusion Language Models](https://arxiv.org/abs/2608.03457) | 2026.08 | Arxiv | Scales sparse diffusion pretraining to 30B parameters with 3B active |
+| [Semantic Diffusion Language Models via Low-Rank Corruption](https://openreview.net/forum?id=KJlx4wRnPJ) | 2026.09 | ICLR | Corrupts tokens using low-rank semantic substitution kernels during diffusion |
+| [Error-Aware Flexible-Length Diffusion Language Model](https://openreview.net/forum?id=kBBg5ns9EU) | 2026.09 | ICLR | Learns insertion and deletion for flexible-length diffusion error correction |
+| [Non-Markovian Uniform-State Diffusion Language Models](https://openreview.net/forum?id=USbMFtr7jD) | 2026.09 | ICLR | Designs non-Markovian couplings for uniform-state diffusion with shared optimal predictors |
+| [Dependency-Structured Generation with Masked Diffusion Language Models](https://openreview.net/forum?id=ZZnPPrOTIA) | 2026.09 | ICLR | Models dependency-structured token generation with reveal prerequisite graphs |
+| [Dependency-Aware Masking for Parallel Decoding in Masked Diffusion Language Models](https://openreview.net/forum?id=UVFPueQBHL) | 2026.09 | ICLR | Trains diffusion models with dependency-informed masking schedules |
+| [Scaling Order Learning for Diffusion LLMs](https://openreview.net/forum?id=eJzqNAI5SN) | 2026.09 | ICLR | Learns example-dependent reveal-order distributions through variational diffusion training |
+| [Rethinking Tokenization for Discrete Diffusion Language Models](https://openreview.net/forum?id=FJcQxyHcM7) | 2026.09 | ICLR | Analyzes tokenizer-induced factorization error and proposes weighted mutual-information merges |
+| [LLaDA MoE v2: Scaling Mixture-of-Experts Diffusion Language Models](https://arxiv.org/abs/2608.03457) | 2026.08 | ICLR | Scales sparse diffusion pretraining to 30B parameters with 3B active |
 | [MDLMPE: Distribution Aware Positional Encoding for Masked Diffusion Language Models](https://arxiv.org/abs/2608.03769) | 2026.08 | Arxiv | Designs positional encodings around masked diffusion's input distribution |
 | [Retrofitting Linear Attention into Diffusion Language Models](https://arxiv.org/abs/2608.06628) | 2026.08 | Arxiv | Keeps exact within-block attention and applies linear attention to history |
 | [Reducing Pretraining-Generation Mismatch in Diffusion Language Models](https://arxiv.org/abs/2608.09424) | 2026.08 | Arxiv | Preserves a clean prefix while denoising the suffix during training |
@@ -120,6 +132,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [PreDiff-LM: Pretrained Discrete Masked Diffusion Language Modeling with Hybrid Attention](https://arxiv.org/abs/2607.25157) | 2026.07 | Arxiv | Adapts pretrained weights to masked diffusion with hybrid attention |
 | [DiffusionGemma Technical Report](https://arxiv.org/abs/2608.00146) | 2026.07 | Arxiv | Refines 256-token blocks in parallel with a discrete diffusion language model |
 | [Mean-to-Score Discrete Diffusion: Posterior-Mean Denoisers for Score Entropy](https://arxiv.org/abs/2607.21372) | 2026.07 | Arxiv | Converts clean-token posterior means to scores through exact kernel-dependent maps |
+| [From Interface to Inference: Eliciting Any-Order Inference from Any-Order Models](https://arxiv.org/abs/2607.26504) | 2026.07 | NeurIPS Workshop | Uses insertion and latent-space diffusion to enable any-order inference |
 | [Forward-Free Diffusion Language Models with BPTT-Free Looped Refinement](https://arxiv.org/abs/2606.08357) | 2026.06 | Arxiv | Trains recurrent denoising without a hand-designed forward process |
 | [Semantic DLM+: Improving Diffusion Language Models through Bias-variance Trade-off in Transition Kernel Design](https://arxiv.org/abs/2606.15327) | 2026.06 | NeurIPS | Analyzes generalization trade-offs in designing semantic diffusion transition kernels |
 | [VoidPadding: Let [VOID] Handle Padding in Masked Diffusion Language Models so that [EOS] Can Focus on Semantic Termination](https://arxiv.org/abs/2606.17999) | 2026.06 | Arxiv | Separates padding from semantic termination with a dedicated VOID token |
@@ -127,6 +140,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Improved Large Language Diffusion Models](https://arxiv.org/abs/2606.25331) | 2026.06 | Arxiv | Scales fully bidirectional masked diffusion pretraining and instruction tuning |
 | [Bifocal Diffusion Language Models: Asymmetric Bidirectional Context for Parallel Generation](https://arxiv.org/abs/2606.27732) | 2026.06 | Arxiv | Uses asymmetric bidirectional context to support cached parallel generation |
 | [Drifting Objectives for Refining Discrete Diffusion Language Models](https://arxiv.org/abs/2605.19470) | 2026.05 | Arxiv | Adapts a drifting objective to differentiable categorical token predictions |
+| [Learned Relay Representations for Forward-Thinking Discrete Diffusion Models](https://arxiv.org/abs/2605.22967) | 2026.05 | ICLR | Learns per-token recurrent latent relays across masked denoising steps |
 | [Introspective Diffusion Language Models (I-DLM)](https://arxiv.org/abs/2604.11035) | 2026.04 | COLM | Verifies previous tokens while advancing parallel diffusion generation |
 | [W1-4B-dLLM (WhaletechAI)](https://huggingface.co/WhaletechAI/W1-4B-dLLM-Base) | 2026.04 | HF Model | Releases a 4B masked diffusion checkpoint for text generation; [demo](https://vibe.whaletech.ai/) |
 | [Expert-Choice Routing Enables Adaptive Computation in Diffusion Language Models](https://arxiv.org/abs/2604.01622) | 2026.04 | COLM | Adjusts expert-choice routing capacity by denoising timestep |
@@ -173,23 +187,28 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 2.2 Continuous & Latent Space Diffusion
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
-| [Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models](https://arxiv.org/abs/2610.00894) | 2026.10 | Arxiv | Coordinates semi-autoregressive diffusion with block or sliding-window schedules |
-| [Scaling and Distilling Text Embeddings for Better Diffusibility](https://arxiv.org/abs/2610.01016) | 2026.10 | Arxiv | Text embedding geometry |
-| [Hierarchical Continuous Diffusion Language Models](https://arxiv.org/abs/2610.02193) | 2026.10 | Arxiv | Hierarchical continuous states |
-| [Large Language Continuous Diffusion Models](https://arxiv.org/abs/2610.02665) | 2026.10 | Arxiv | Denoises low-dimensional token embeddings using steerable ODE/SDE trajectories |
+| [PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](https://arxiv.org/abs/2612.30448) | 2026.12 | Arxiv | Trains continuous text flows with detached discrete token readout supervision |
+| [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310) | 2026.12 | Arxiv | Refines continuous unresolved token states before confidence-based discrete commitment |
+| [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732) | 2026.12 | Arxiv | Trains continuous language denoisers jointly with image generation from scratch |
+| [Towards Training Your Language Flow Model from Scratch](https://arxiv.org/abs/2612.06003) | 2026.12 | Arxiv | Trains an 8B embedding-flow language model with variational flow matching |
+| [Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models](https://arxiv.org/abs/2610.00894) | 2026.10 | ICLR | Coordinates semi-autoregressive diffusion with block or sliding-window schedules |
+| [Scaling and Distilling Text Embeddings for Better Diffusibility](https://arxiv.org/abs/2610.01016) | 2026.10 | ICLR | Text embedding geometry |
+| [Hierarchical Continuous Diffusion Language Models](https://arxiv.org/abs/2610.02193) | 2026.10 | ICLR | Hierarchical continuous states |
+| [Large Language Continuous Diffusion Models](https://arxiv.org/abs/2610.02665) | 2026.10 | ICLR | Denoises low-dimensional token embeddings using steerable ODE/SDE trajectories |
 | [Denoising Hierarchical Representations: Joint Continuous Diffusion for Language Modeling](https://arxiv.org/abs/2610.08738) | 2026.10 | Arxiv | Hierarchical continuous representations |
 | [Noise Your Prompt: Noising Conditioning Tokens in Continuous Diffusion Language Models](https://arxiv.org/abs/2610.09145) | 2026.10 | TMLR | Adds noise to conditioning prompts during continuous diffusion training |
-| [Denoising Blocks, Not Tokens: Efficient Compressed Continuous Diffusion with Branching Token Realization](https://arxiv.org/abs/2610.09311) | 2026.10 | Arxiv | Compressed block latents |
-| [On the Design Space of Continuous Diffusion Language Models](https://arxiv.org/abs/2610.13834) | 2026.10 | Arxiv | Continuous diffusion, discrete reveals |
+| [Denoising Blocks, Not Tokens: Efficient Compressed Continuous Diffusion with Branching Token Realization](https://arxiv.org/abs/2610.09311) | 2026.10 | ICLR | Compressed block latents |
+| [On the Design Space of Continuous Diffusion Language Models](https://arxiv.org/abs/2610.13834) | 2026.10 | ICLR | Continuous diffusion, discrete reveals |
 | [Designing Transformers for Continuous Diffusion Language Models](https://arxiv.org/abs/2610.22330) | 2026.10 | Arxiv | Continuous denoiser architecture |
 | [LLaCO: Continuous Diffusion for Large Language Models with Competition-Aware Semantic Scheduling](https://arxiv.org/abs/2610.32604) | 2026.10 | Arxiv | Schedules spherical text diffusion according to how token identity decays |
-| [Spherical Brownian Diffusion for Language Modeling](https://arxiv.org/abs/2610.35101) | 2026.10 | Arxiv | Spherical Brownian diffusion |
+| [Spherical Brownian Diffusion for Language Modeling](https://arxiv.org/abs/2610.35101) | 2026.10 | ICLR | Spherical Brownian diffusion |
 | [Repurposing Pre-trained LLMs as High Fidelity Continuous Text Autoencoders](https://arxiv.org/abs/2609.27248) | 2026.09 | Arxiv | Reuses pretrained decoder-only language models as continuous text autoencoders |
 | [ELF-REG: Scaling Continuous Diffusion Language Models to Reasoning Tasks](https://arxiv.org/abs/2609.29102) | 2026.09 | Arxiv | Aligns denoiser features and jointly diffuses teacher representations |
 | [One Latent, Many Tokens: Jointly Learning Compressed Embeddings for Efficient Language Diffusion](https://arxiv.org/abs/2609.33698) | 2026.09 | Arxiv | Jointly learns compressed text embeddings and their diffusion model |
-| [Simplex Diffusion Models](https://arxiv.org/abs/2609.35553) | 2026.09 | Arxiv | Diffuses probability vectors on the simplex to represent uncertainty over categories |
-| [Simplex Relaxation for Discrete Diffusion](https://arxiv.org/abs/2608.10615) | 2026.08 | Arxiv | Augments uniform categorical diffusion with auxiliary simplex-valued states |
-| [AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling](https://arxiv.org/abs/2608.02602) | 2026.08 | Arxiv | Separates construction of decodable text latents from their diffusion dynamics |
+| [Simplex Diffusion Models](https://arxiv.org/abs/2609.35553) | 2026.09 | ICLR | Diffuses probability vectors on the simplex to represent uncertainty over categories |
+| [A Spectral Perspective on Continuous Diffusion Language Models](https://openreview.net/forum?id=9D0MMjtW7l) | 2026.09 | ICLR | Separates low- and high-frequency components during continuous text diffusion |
+| [Simplex Relaxation for Discrete Diffusion](https://arxiv.org/abs/2608.10615) | 2026.08 | ICLR | Augments uniform categorical diffusion with auxiliary simplex-valued states |
+| [AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling](https://arxiv.org/abs/2608.02602) | 2026.08 | ICLR | Separates construction of decodable text latents from their diffusion dynamics |
 | [Towards Closing the Autoregressive Gap via Entropy-Gated Continuous Bitstream Diffusion](https://arxiv.org/abs/2605.07013) | 2026.05 | NeurIPS | Jointly denoises fixed-width binary codes to generate discrete text tokens |
 | [TextLDM: Language Modeling with Continuous Latent Diffusion](https://arxiv.org/abs/2605.07748) | 2026.05 | Arxiv | Trains a latent diffusion transformer over autoencoded text representations |
 | [How to Train Your Latent Diffusion Language Model Jointly With the Latent Space](https://arxiv.org/abs/2605.07933) | 2026.05 | NeurIPS | Jointly trains the text encoder, diffusion prior, and text decoder |
@@ -215,14 +234,20 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 2.3 AR-to-Diffusion Adaptation
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
-| [DiCALM: Converting Autoregressive Convolution-Attention Language Models into Discrete Diffusion Language Models](https://arxiv.org/abs/2611.33919) | 2026.11 | Arxiv | Converts LFM2 convolution–attention models to masked diffusion generation |
+| [TriAD: A Tri-Mode Autoregressive-Diffusion Language Model](https://arxiv.org/abs/2612.29567) | 2026.12 | Arxiv | Trains switchable low-rank adapters on frozen autoregressive checkpoints |
+| [Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking](https://arxiv.org/abs/2612.27166) | 2026.12 | Arxiv | Converts pretrained vision-language models with modality-aware token masking |
+| [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310) | 2026.12 | Arxiv | Converts a 7B autoregressive model using endpoint and interior denoising |
+| [Autoregressive-to-Block-Diffusion Transfer Needs Its Anchor](https://arxiv.org/abs/2612.07364) | 2026.12 | Arxiv | Preserves a singleton attention anchor during autoregressive-to-block-diffusion conversion |
+| [Distilling Language Knowledge Across Generative Processes](https://arxiv.org/abs/2612.03006) | 2026.12 | ICLR | Distills autoregressive sequence scores into bidirectional masked token reconstruction |
+| [DiCALM: Converting Autoregressive Convolution-Attention Language Models into Discrete Diffusion Language Models](https://arxiv.org/abs/2611.33919) | 2026.11 | EACL | Converts LFM2 convolution–attention models to masked diffusion generation |
 | [Context-Tower Conversion Preserves Generation While Freezing Retains Knowledge: Low-Budget AR-to-Diffusion Conversion of MoE LLMs](https://arxiv.org/abs/2610.02657) | 2026.10 | Arxiv | Low-budget AR conversion |
-| [LED: Improving Masked Diffusion Language Models by Lookahead Editing](https://arxiv.org/abs/2610.23122) | 2026.10 | Arxiv | Qwen conversion, lookahead editing |
+| [LED: Improving Masked Diffusion Language Models by Lookahead Editing](https://arxiv.org/abs/2610.23122) | 2026.10 | ICLR | Qwen conversion, lookahead editing |
 | [HobbyLM: A Sparse Mixture-of-Experts Model Family on a Hobby Budget](https://arxiv.org/abs/2610.34582) | 2026.10 | Arxiv | Small MoE conversion |
 | [BYOD: Build Your Own DLM - Efficient Autoregressive-to-Diffusion Language Model Conversion](https://arxiv.org/abs/2610.41574) | 2026.10 | Arxiv | Converts pretrained autoregressive models to diffusion with low-rank adapters |
 | [dQwen3.5: Hybrid-Attention Diffusion Language Models](https://arxiv.org/abs/2609.20751) | 2026.09 | Arxiv | Adapts hybrid-attention Qwen3.5 checkpoints to diffusion generation |
 | [DreamingGoose: Staged Distillation from Autoregressive Transformers to Bidirectional Recurrent Diffusion Language Models](https://arxiv.org/abs/2609.34253) | 2026.09 | Arxiv | Converts autoregressive transformers into bidirectional recurrent denoisers through staged distillation |
-| [d-OPD: Future-Aware On-Policy Distillation for Block Diffusion Language Models](https://arxiv.org/abs/2609.35362) | 2026.09 | Arxiv | Distills block denoisers using future-aware feedback on their own generations |
+| [d-OPD: Future-Aware On-Policy Distillation for Block Diffusion Language Models](https://arxiv.org/abs/2609.35362) | 2026.09 | ICLR | Distills block denoisers using future-aware feedback on their own generations |
+| [Scaling Order Learning for Diffusion LLMs](https://openreview.net/forum?id=eJzqNAI5SN) | 2026.09 | ICLR | Converts autoregressive checkpoints through learned-order continued diffusion pretraining |
 | [UNIFUSION: Adapting Autoregressive Language Models into Discrete Diffusion under a Unified Reverse-Rate Objective](https://arxiv.org/abs/2607.24507) | 2026.07 | Arxiv | Continually pretrains GPT-2 checkpoints under a unified discrete reverse-rate objective |
 | [DiffusionGemma Technical Report](https://arxiv.org/abs/2608.00146) | 2026.07 | Arxiv | Converts Gemma 4 with denoising fine-tuning, reinforcement learning, and sampler distillation |
 | [Data-Efficient Autoregressive-to-Diffusion Language Models via On-Policy Distillation](https://arxiv.org/abs/2606.06712) | 2026.06 | Arxiv | Distills autoregressive teachers on samples from the diffusion student |
@@ -242,10 +267,13 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
-| [Cola2: Co-Adaptive Hierarchical Language Modeling with Continuous Semantic Compression and Balanced Discrete Generation](https://arxiv.org/abs/2610.31305) | 2026.10 | Arxiv | Semantic latents, masked decoder |
+| [FlexDLLM: Diffuse When Possible, Autoregress When Necessary](https://www.alphaxiv.org/abs/2612.flexdllm-diffusion-autoregressive-inference) | 2026.12 | ICLR | Trains switchable adapters for parallel denoising and state-conditioned autoregressive repair |
+| [DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models](https://arxiv.org/abs/2612.30417) | 2026.12 | Arxiv | Pairs bidirectional masked block encoding with causal token decoding |
+| [TriAD: A Tri-Mode Autoregressive-Diffusion Language Model](https://arxiv.org/abs/2612.29567) | 2026.12 | Arxiv | Unifies autoregressive, standalone diffusion, and self-speculative generation in one backbone |
+| [Cola2: Co-Adaptive Hierarchical Language Modeling with Continuous Semantic Compression and Balanced Discrete Generation](https://arxiv.org/abs/2610.31305) | 2026.10 | ICLR | Semantic latents, masked decoder |
 | [Fast Block Diffusion Training via Multi-Mask Context Sharing](https://aclanthology.org/2026.emnlp-main.2034/) | 2026.10 | EMNLP | Shares clean context across multiple masked views during block diffusion training |
 | [Unlocking Lossless Speedups in LLMs via Discrete Diffusion](https://arxiv.org/abs/2609.04010) | 2026.09 | Arxiv | Uses diffusion to sample multiple tokens from an autoregressive distribution |
-| [Fixed State, Long Reach: What a Constant-Size Cache Buys Block Diffusion at Scale](https://arxiv.org/abs/2609.11998) | 2026.09 | Arxiv | Compares recurrent, attention, and hybrid block denoisers with bounded state |
+| [Fixed State, Long Reach: What a Constant-Size Cache Buys Block Diffusion at Scale](https://arxiv.org/abs/2609.11998) | 2026.09 | ICLR | Compares recurrent, attention, and hybrid block denoisers with bounded state |
 | [Zarya: A Hybrid Autoregressive--Masked Diffusion Language Model with Flexible Training and Dual-Mode Inference](https://arxiv.org/abs/2609.19868) | 2026.09 | Arxiv | Jointly trains masked diffusion and autoregressive objectives for dual-mode decoding |
 | [Set Diffusion: Interpolating Token Orderings Between Autoregression and Diffusion for Fast and Flexible Decoding](https://arxiv.org/abs/2607.01775) | 2026.07 | ICML | Factorizes likelihood over flexible token sets with set-causal caching |
 | [Training Hybrid Block Diffusion Language Models with Partial Bidirectionality](https://arxiv.org/abs/2607.02805) | 2026.07 | Arxiv | Restricts reverse Mamba scans to active blocks for exact caching |
@@ -260,6 +288,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Triplet-Block Diffusion RWKV](https://arxiv.org/abs/2605.25969) | 2026.05 | EMNLP Findings | Combines recurrent RWKV modeling with bidirectional block denoising |
 | [Breaking Block Boundaries: Anchor-based History-stable Decoding for Diffusion Large Language Models](https://arxiv.org/abs/2604.08964) | 2026.04 | ACL | Uses stable history anchors for dynamic decoding across block boundaries |
 | [When to Commit? Towards Variable-Size Self-Contained Blocks for Discrete Diffusion Language Models](https://arxiv.org/abs/2604.23994) | 2026.04 | Arxiv | Commits variable-size blocks when they are sufficiently self-contained |
+| [On the Trainability of Masked Diffusion Language Models via Blockwise Locality](https://arxiv.org/abs/2604.24832) | 2026.04 | NeurIPS Workshop | Introduces locality-aware blockwise objectives to stabilize ordered diffusion generation |
 | [Swordsman: Entropy-Driven Adaptive Block Partition for Efficient Diffusion Language Models](https://arxiv.org/abs/2602.04399) | 2026.02 | ICML | Uses token entropy to set decoding block boundaries dynamically |
 | [WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference](https://arxiv.org/abs/2512.22737v1) | 2025.12 | ICML | Uses standard causal attention for prefix-cache-friendly parallel denoising |
 | [ReFusion: Diffusion LLM with Parallel Autoregressive Decoding](https://arxiv.org/abs/2512.13586v1) | 2025.12 | ICLR | Reorders token slots to interleave parallel denoising with causal decoding |
@@ -278,12 +307,15 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 3.1 Reasoning & Planning
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models](https://arxiv.org/abs/2612.30508) | 2026.12 | ICLR | Aggregates order-diverse diffusion reasoning trajectories with majority voting |
+| [SKETCH-AND-ACT: Rethinking Planning for Diffusion Language Agents](https://arxiv.org/abs/2612.21593) | 2026.12 | Arxiv | Learns deferred-variable plan sketches and selectively revises resolved arguments |
+| [GUIDE: Error-Guided Masking for Diffusion Refinement of Autoregressive Drafts](https://arxiv.org/abs/2612.16051) | 2026.12 | Arxiv | Uses judged error locations to remask and repair mathematical drafts |
 | [Anchors Enhance Controllability and Reasoning of Diffusion Language Models](https://arxiv.org/abs/2610.15097) | 2026.10 | Arxiv | Learned reasoning anchors |
 | [CaLR: Causal Latent Revision for Robust Diffusion Reasoning](https://arxiv.org/abs/2609.20981) | 2026.09 | Arxiv | Searches and revises reasoning trajectories in a constrained latent space |
 | [LOCKR: A Hidden-State Trajectory-Guided Planner for Detecting and Repairing Stable-but-Wrong Lock-In in Diffusion Language Models](https://arxiv.org/abs/2609.27220) | 2026.09 | Arxiv | Detects and repairs reasoning lock-in using hidden-state trajectories |
 | [Towards Efficient Reasoning: Learning Causal Shortcuts for Diffusion Language Models](https://arxiv.org/abs/2609.28272) | 2026.09 | EMNLP | Prioritizes causal shortcut tokens in a diffusion reasoning curriculum |
 | [Reasoning with Continuous Latent Diffusion](https://arxiv.org/abs/2609.35694) | 2026.09 | Arxiv | Reasons through diffusion over continuous text embeddings |
-| [Blackboard Intelligence Can Surpass Autoregressive on Globally Constrained Problems](https://arxiv.org/abs/2609.38806) | 2026.09 | Arxiv | Tests editable inference on reasoning tasks with global constraints |
+| [Blackboard Intelligence Can Surpass Autoregressive on Globally Constrained Problems](https://arxiv.org/abs/2609.38806) | 2026.09 | ICLR | Tests editable inference on reasoning tasks with global constraints |
 | [Escaping Confidence Trap: Evolutionary Decoding for Mathematical Reasoning in Diffusion LLMs](https://arxiv.org/abs/2608.00605) | 2026.08 | Arxiv | Evolves competing reasoning states during training-free diffusion decoding |
 | [Semantic Reasoning Denoising: Correcting Language Model Reasoning with Semantic Operators](https://arxiv.org/abs/2608.22090) | 2026.08 | Arxiv | Revises natural-language reasoning traces with semantic Markov operators |
 | [DCGC: Draft-Conditioned Global Correction for Complex Reasoning with Masked Diffusion Models](https://arxiv.org/abs/2608.25428) | 2026.08 | EMNLP | Conditions masked diffusion on an imperfect solution draft for global correction |
@@ -315,6 +347,12 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 3.2 Alignment & Reinforcement Learning
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling](https://arxiv.org/abs/2612.30164) | 2026.12 | ECCV | Optimizes diffusion trajectories with immediate prefix and look-ahead preference rewards |
+| [Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models](https://arxiv.org/abs/2612.17203) | 2026.12 | Arxiv | Alternates black-box reward value estimation and discrete diffusion fine-tuning |
+| [cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding](https://arxiv.org/abs/2612.11346) | 2026.12 | Arxiv | Optimizes causal diffusion policies using exact likelihoods of contiguous decoding trajectories |
+| [ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models](https://arxiv.org/abs/2612.06768) | 2026.12 | ICLR | Lifts terminal rewards through hybrid diffusion and autoregressive resolution hierarchies |
+| [Flux Learns to Write](https://arxiv.org/abs/2612.06439) | 2026.12 | Arxiv | Couples text reasoning and image regeneration rewards through cross-modal optimization |
+| [Distilling Language Knowledge Across Generative Processes](https://arxiv.org/abs/2612.03006) | 2026.12 | ICLR | Distills student-generated completions using bidirectional-aware autoregressive sequence scores |
 | [Train the Sampler You Run: Few-Step Masked Diffusion Language Models via Mixture-Likelihood Fine-Tuning](https://arxiv.org/abs/2611.02666) | 2026.11 | Arxiv | Fine-tunes denoisers against an importance-weighted bound on their sampler likelihood |
 | [PBPO: Prefix-Block Policy Optimization for Diffusion Language Models](https://arxiv.org/abs/2611.07783) | 2026.11 | Arxiv | Prefix-block policy optimization |
 | [FEROM: Frontier Endogenous Reveal-Order Marginal Policy Optimization for Masked Diffusion LMs](https://arxiv.org/abs/2611.10369) | 2026.11 | NeurIPS | Reveal-order marginal policy optimization |
@@ -322,26 +360,32 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [SemMask: Semantic-Prioritized Progressive Masking for Diffusion Language Models](https://arxiv.org/abs/2611.19560) | 2026.11 | Arxiv | Semantic masking curriculum |
 | [Beyond Replacement: Levenshtein Editing for Diffusion Language Models](https://arxiv.org/abs/2611.23750) | 2026.11 | Arxiv | Levenshtein edit post-training |
 | [Rethinking Knowledge Distillation for Diffusion Language Models](https://arxiv.org/abs/2611.33670) | 2026.11 | NeurIPS | Knowledge distillation objectives |
-| [IDRF: Inverse-Distilled Reward Fine-tuning of Masked Discrete Diffusion Models](https://arxiv.org/abs/2610.03641) | 2026.10 | Arxiv | Fine-tunes few-step masked generators through inverse-distilled reward supervision |
+| [IDRF: Inverse-Distilled Reward Fine-tuning of Masked Discrete Diffusion Models](https://arxiv.org/abs/2610.03641) | 2026.10 | ICLR | Fine-tunes few-step masked generators through inverse-distilled reward supervision |
 | [Pivot-SD: Efficient Self-Distillation for Masked Diffusion Language Models](https://arxiv.org/abs/2610.03665) | 2026.10 | EMNLP | Self-distills selected high-impact commitments in denoising trajectories |
 | [Stabilizing language models under continual learning via condition-anchored distillation](https://arxiv.org/abs/2610.06940) | 2026.10 | Arxiv | Replays old prompts with frozen-model targets to reduce forgetting |
-| [Towards Unbiased On-Policy Distillation for Block Diffusion Language Models](https://arxiv.org/abs/2610.05373) | 2026.10 | Arxiv | Stable on-policy distillation |
-| [Representation-Space MMD for Diffusion Language Models](https://arxiv.org/abs/2610.06648) | 2026.10 | Arxiv | Matches generated and reference distributions in frozen denoiser feature space |
-| [Enhancing Diffusion Language Models with Autoregressive Post-Training Weights](https://arxiv.org/abs/2610.08108) | 2026.10 | Arxiv | Training-free weight transfer |
+| [Towards Unbiased On-Policy Distillation for Block Diffusion Language Models](https://arxiv.org/abs/2610.05373) | 2026.10 | ICLR | Stable on-policy distillation |
+| [Representation-Space MMD for Diffusion Language Models](https://arxiv.org/abs/2610.06648) | 2026.10 | ICLR | Matches generated and reference distributions in frozen denoiser feature space |
+| [Enhancing Diffusion Language Models with Autoregressive Post-Training Weights](https://arxiv.org/abs/2610.08108) | 2026.10 | ICLR | Training-free weight transfer |
 | [JustOPD: On-Policy Distillation from Autoregressive to Diffusion Language Models](https://arxiv.org/abs/2610.17397) | 2026.10 | Arxiv | AR-to-diffusion policy distillation |
-| [RL Post-Training Diffusion Language Models Along Their Own Generation Paths](https://arxiv.org/abs/2610.17266) | 2026.10 | Arxiv | Uses potential-anchored rewards to align consecutive denoising transitions |
+| [RL Post-Training Diffusion Language Models Along Their Own Generation Paths](https://arxiv.org/abs/2610.17266) | 2026.10 | ICLR | Uses potential-anchored rewards to align consecutive denoising transitions |
 | [A Few More Tokens Ahead: Reinforcing Parallelism in Diffusion LLMs](https://arxiv.org/abs/2610.18200) | 2026.10 | Arxiv | RL for parallel decoding |
-| [Match the Canvas, Not Just the Answer: Predictability-Aware SFT for Diffusion Language Models](https://arxiv.org/abs/2610.18001) | 2026.10 | Arxiv | Selects supervised training canvases and targets by token predictability |
+| [Match the Canvas, Not Just the Answer: Predictability-Aware SFT for Diffusion Language Models](https://arxiv.org/abs/2610.18001) | 2026.10 | ICLR | Selects supervised training canvases and targets by token predictability |
 | [Outcome-Routed Distillation and Reinforcement Learning for Diffusion Language Models](https://arxiv.org/abs/2610.19271) | 2026.10 | NeurIPS Workshop | Routes training examples by outcome between distillation and reinforcement learning |
 | [ForkGRPO: Efficient Exploration and Fine-Grained Credit Assignment for Diffusion Language Models](https://arxiv.org/abs/2610.19408) | 2026.10 | Arxiv | Segment-level credit assignment |
 | [On-Policy Residual Learning for Diffusion Language Models](https://arxiv.org/abs/2610.20687) | 2026.10 | Arxiv | On-policy residual learning |
 | [DTCA: Denoising Token Credit Assignment for Reinforcement Learning in Diffusion Language Models](https://arxiv.org/abs/2610.35201) | 2026.10 | Arxiv | Token-level RL credit |
+| [Backpropagating Verifier Rewards Through Continuous Flow Language Models](https://arxiv.org/abs/2610.19080) | 2026.10 | ICLR | Backpropagates verifier rewards through learned critics of intermediate token embeddings |
 | [CanvasAnneal: Curriculum Reinforcement Learning for Diffusion Language Models](https://arxiv.org/abs/2609.13060) | 2026.09 | Arxiv | Introduces a curriculum for reinforcement learning over diffusion canvases |
 | [Informed Masking: Structure-Aware Perturbation for Reinforcement Learning in Diffusion Large Language Models](https://arxiv.org/abs/2609.25927) | 2026.09 | EMNLP Findings | Masks downstream tokens to construct better-posed reinforcement learning subproblems |
 | [ForkLeft: Entropy-First Rollouts for Prefix-Aligned Autoregressive-to-Diffusion Distillation](https://arxiv.org/abs/2609.32448) | 2026.09 | Arxiv | Separates entropy-ordered student rollouts from prefix-aligned teacher supervision |
-| [CT-OPD: Counterfactual Trace On-Policy Distillation for Diffusion Vision-Language Models](https://arxiv.org/abs/2609.32781) | 2026.09 | Arxiv | Distills diffusion vision–language models using counterfactual denoising traces |
-| [Fine-Tuning Diffusion Language Models with Context Selection and Target Weighting](https://arxiv.org/abs/2609.38385) | 2026.09 | Arxiv | Selects informative revealed context and reweights targets during fine-tuning |
+| [CT-OPD: Counterfactual Trace On-Policy Distillation for Diffusion Vision-Language Models](https://arxiv.org/abs/2609.32781) | 2026.09 | ICLR | Distills diffusion vision–language models using counterfactual denoising traces |
+| [Fine-Tuning Diffusion Language Models with Context Selection and Target Weighting](https://arxiv.org/abs/2609.38385) | 2026.09 | ICLR | Selects informative revealed context and reweights targets during fine-tuning |
 | [Exploring More, Reasoning Better: Stepwise Risk-Sensitive GRPO for Diffusion Language Models](https://arxiv.org/abs/2610.00661) | 2026.09 | Arxiv | Adapts risk-sensitive policy updates over the denoising trajectory |
+| [Learning from Failures: Verified Edit Distillation for Variable-Length Diffusion Language Models](https://openreview.net/forum?id=CZ0WxNn3Ex) | 2026.09 | ICLR | Distills execution-verified repairs into length-changing diffusion edit operations |
+| [Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models](https://openreview.net/forum?id=KuYnsTfsDe) | 2026.09 | ICLR | Learns flexible reveal orders for masked-diffusion reinforcement learning |
+| [SwiftDLM: From Trajectory Imitation to Self-Exploration in Diffusion Language Models](https://openreview.net/forum?id=4YH7vRE8JL) | 2026.09 | ICLR | Rewards accurate and efficient denoising trajectories through reinforcement learning |
+| [HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models](https://openreview.net/forum?id=rvjI95E3hR) | 2026.09 | ICLR | Learns hierarchical block-size selection with group relative policy optimization |
+| [Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment](https://openreview.net/forum?id=gjhxrKEbKg) | 2026.09 | ICLR | Aligns prior decoding trajectories during continual reinforcement learning to reduce forgetting |
 | [Beyond On-Policy Exploration: Integrating External Policy Rollouts for Reinforcement Learning in Diffusion Language Models](https://arxiv.org/abs/2608.01717) | 2026.08 | Arxiv | Combines diffusion rollouts with length-controlled samples from external policies |
 | [A Continuous-Time Reinforcement Learning Framework for Fine-Tuning Discrete Diffusion Models](https://arxiv.org/abs/2607.14522) | 2026.07 | Arxiv | Optimizes continuous-time discrete diffusion with nondifferentiable rewards |
 | [Mask-Aware Policy Gradients for Diffusion Language Models](https://arxiv.org/abs/2607.15200) | 2026.07 | COLM | Accounts for masking decisions when estimating diffusion policy gradients |
@@ -350,10 +394,12 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Back on Track: Aligning Rewards and States for Reasoning in Diffusion Large Language Models](https://arxiv.org/abs/2606.08501) | 2026.06 | EMNLP Findings | Aligns process rewards and training states with denoising trajectories |
 | [A2D2: Fine-Tuning Any-Length Discrete Diffusion for Adaptive Decoding](https://arxiv.org/abs/2606.13565) | 2026.06 | Arxiv | Jointly tunes insertion and denoising policies for variable-length generation |
 | [SLIM-RL: Risk-Budgeted Random-Masking RL for Diffusion LLMs Without Trajectory Slicing](https://arxiv.org/abs/2607.00208) | 2026.06 | Arxiv | Trains on risk-budgeted rollouts with a trace-free random-masking objective |
-| [dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models](https://arxiv.org/abs/2606.23623) | 2026.06 | Arxiv | Reinforcement-learns discrete action denoising trajectories for vision–language–action models |
+| [dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models](https://arxiv.org/abs/2606.23623) | 2026.06 | ICLR | Reinforcement-learns discrete action denoising trajectories for vision–language–action models |
+| [DiPOD: Diffusion Policy Optimization without Drifting Apart](https://arxiv.org/abs/2606.13795) | 2026.06 | ICLR | Interleaves policy-gradient updates with on-policy ELBO self-distillation regularization |
 | [Relative Score Policy Optimization for Diffusion Language Models](https://arxiv.org/abs/2605.10218) | 2026.05 | Arxiv | Reinforcement-learns using relative scores and verifiable rewards |
-| [Adaptive Steering and Remasking for Safe Generation in Diffusion Language Models](https://arxiv.org/abs/2605.13043) | 2026.05 | Arxiv | Adapts safety steering and remasking during inference |
+| [Adaptive Steering and Remasking for Safe Generation in Diffusion Language Models](https://arxiv.org/abs/2605.13043) | 2026.05 | ICLR | Adapts safety steering and remasking during inference |
 | [Beyond Mode-Seeking RL: Trajectory-Balance Post-Training for Diffusion Language Models](https://arxiv.org/abs/2605.13935) | 2026.05 | Arxiv | Fits reward-tilted diffusion trajectories with a trajectory-balance objective |
+| [DACA-GRPO: Denoising-Aware Credit Assignment for Reinforcement Learning in Diffusion Language Models](https://arxiv.org/abs/2605.16342) | 2026.05 | NeurIPS | Assigns denoising-progress credit and stratifies masking to improve GRPO likelihoods |
 | [DARE: Diffusion Large Language Models Alignment and Reinforcement Executor](https://arxiv.org/abs/2604.04215) | 2026.04 | COLM | Provides an open framework for diffusion reinforcement learning and evaluation |
 | [TRIMS: Trajectory-Ranked Instruction Masked Supervision for Diffusion Language Models](https://arxiv.org/abs/2604.00666) | 2026.04 | COLM | Fine-tunes masked models with supervision from ranked denoising trajectories |
 | [Reinforcement Learning for Diffusion LLMs with Entropy-Guided Step Selection and Stepwise Advantages](https://arxiv.org/abs/2603.12554) | 2026.03 | NeurIPS | Selects denoising steps by entropy and assigns stepwise advantages |
@@ -378,7 +424,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Revolutionizing RL Framework for Diffusion Large Language Models](https://arxiv.org/pdf/2509.06949) | 2025.09 | ICLR | Post-trains diffusion models on preferred inference trajectories |
 | [A2D: Any-Order, Any-Step Safety Alignment for Diffusion Language Models](https://arxiv.org/abs/2509.23286v1) | 2025.09 | ICLR | Trains token-level refusal across denoising steps and token orders |
 | [DiffuGuard: How Intrinsic Safety is Lost and Found in Diffusion Large Language Models](https://arxiv.org/abs/2509.24296v1) | 2025.09 | ICLR | Recovers safer generations with training-free remasking and filtering |
-| [RFG: Test-Time Scaling for Diffusion Large Language Model Reasoning with Reward-Free Guidance](https://arxiv.org/abs/2509.25604v1) | 2025.09 | Arxiv | Derives a test-time reasoning guidance signal from model checkpoints |
+| [RFG: Test-Time Scaling for Diffusion Large Language Model Reasoning with Reward-Free Guidance](https://arxiv.org/abs/2509.25604v1) | 2025.09 | ICLR | Derives a test-time reasoning guidance signal from model checkpoints |
 | [Where to Start Alignment? Diffusion Large Language Model May Demand a Distinct Position](https://arxiv.org/abs/2508.12398v1) | 2025.08 | AAAI | Evaluates position-dependent safety and aligns diffusion generation accordingly |
 | [MDPO: Overcoming the Training-Inference Divide](https://arxiv.org/abs/2508.13148) | 2025.08 | Arxiv | Matches the reinforcement learning objective to progressive inference refinement |
 | [Reward-Weighted Sampling: Enhancing Non-Autoregressive Characteristics in Masked Diffusion LLMs](https://arxiv.org/abs/2509.00707) | 2025.08 | EMNLP | Uses external reward scores to guide iterative token sampling |
@@ -394,6 +440,15 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models](https://arxiv.org/abs/2612.30508) | 2026.12 | ICLR | Perturbs token reveal rankings to diversify test-time diffusion reasoning |
+| [SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty](https://arxiv.org/abs/2612.20394) | 2026.12 | Arxiv | Paces generation horizons and separates uncertain duplicate token commitments |
+| [DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models](https://arxiv.org/abs/2612.18366) | 2026.12 | Arxiv | Builds dependence-aware commit sets and revises tokens through spaced sampling |
+| [Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models](https://arxiv.org/abs/2612.16437) | 2026.12 | AAAI | Suppresses distant token commitments before releasing them to prevent degeneration |
+| [From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models](https://arxiv.org/abs/2612.14222) | 2026.12 | Arxiv | Adapts unmasking schedules using observable prediction and selection error proxies |
+| [cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding](https://arxiv.org/abs/2612.11346) | 2026.12 | Arxiv | Commits contiguous token runs to preserve dependencies in causal decoding |
+| [RIPPLE: Exploiting Token Stability Propagation for Efficient Diffusion LLM Decoding](https://arxiv.org/abs/2612.09434) | 2026.12 | Arxiv | Commits stable neighboring tokens beyond the active decoding block |
+| [Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models](https://arxiv.org/abs/2612.08309) | 2026.12 | Arxiv | Selects parallel commits using dependency penalties from hidden-state similarity |
+| [Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs](https://arxiv.org/abs/2612.06029) | 2026.12 | ICLR | Selects compatible tokens using multi-hop attention graph resistance |
 | [PACT: Certifying What Is Written in Parallel Decoding of Diffusion Language Models](https://arxiv.org/abs/2611.04152) | 2026.11 | Arxiv | Certifies sampled token sets before committing updates in parallel |
 | [VIGOR: Visual Gain Ordering for Hallucination Mitigation in Multimodal Discrete Diffusion Language Models](https://arxiv.org/abs/2611.05066) | 2026.11 | NeurIPS | Visual gain ordering |
 | [Measured Coupling for Parallel Decoding in Diffusion Language Models](https://arxiv.org/abs/2611.08307) | 2026.11 | Arxiv | Measured token coupling |
@@ -403,29 +458,35 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [RES: Accelerating Diffusion Language Models with Rolling Entropy Sampling](https://arxiv.org/abs/2611.29066) | 2026.11 | Arxiv | Rolling entropy commitment |
 | [Bayesian Entropy-based Reordering for Calibrated Diffusion Language Models](https://arxiv.org/abs/2610.05125) | 2026.10 | Arxiv | Bayesian token commitment |
 | [Domino: Joint Unmasking via First-order Markov Chain for Few-Step Masked Diffusion](https://arxiv.org/abs/2611.18645) | 2026.10 | Arxiv | Joint Markov unmasking |
-| [TIPS: A Tiny Inference-time Policy for Scaling in Diffusion Language Models](https://arxiv.org/abs/2610.22099) | 2026.10 | Arxiv | Learned token commitment |
+| [TIPS: A Tiny Inference-time Policy for Scaling in Diffusion Language Models](https://arxiv.org/abs/2610.22099) | 2026.10 | ICLR | Learned token commitment |
 | [Balance-Aware Pivot Selection for Parallel Diffusion LLM Decoding](https://arxiv.org/abs/2610.26040) | 2026.10 | Arxiv | Reveals central pivots in contiguous masked spans to balance parallel decoding |
 | [Random Remasking Scales Masked Diffusion Inference](https://arxiv.org/abs/2610.30744) | 2026.10 | Arxiv | Scales random remasking and trains denoisers on their own trajectory errors |
 | [SetCommit: Coordinated Token Commitments for Few-Step Diffusion Language Model Decoding](https://arxiv.org/abs/2610.31120) | 2026.10 | Arxiv | Coordinated token commitment |
-| [Learning When to Commit: Schedule Distillation for Fast Diffusion Language Models](https://arxiv.org/abs/2610.35804) | 2026.10 | Arxiv | Commitment schedule distillation |
+| [Learning When to Commit: Schedule Distillation for Fast Diffusion Language Models](https://arxiv.org/abs/2610.35804) | 2026.10 | ICLR | Commitment schedule distillation |
 | [Cord: Confidence-Anchored Order Residual Decoding for Masked Diffusion Language Models](https://arxiv.org/abs/2610.39372) | 2026.10 | Arxiv | Learns prompt-conditioned deviations from confidence-based token reveal order |
 | [From Truncation to Commitment: Persistent Context in Uniform Discrete Diffusion](https://arxiv.org/abs/2609.01043) | 2026.09 | NeurIPS Workshop | Carries confident token commitments across steps of uniform diffusion |
-| [Early-Bird Decoding: Accelerating Diffusion LLMs with Learnable Block Sizes and Parallel Sampling](https://arxiv.org/abs/2609.16450) | 2026.09 | Arxiv | Learns decoding block sizes and parallel token selection policies |
-| [Low-Confidence Remasking Traps Flexibility: Realizing Arbitrary-Order Potential for Diverse Rollouts in Diffusion LLMs](https://arxiv.org/abs/2609.34509) | 2026.09 | NeurIPS Workshop | Diagnoses low-confidence remasking bias and diversifies arbitrary-order rollouts |
+| [Early-Bird Decoding: Accelerating Diffusion LLMs with Learnable Block Sizes and Parallel Sampling](https://arxiv.org/abs/2609.16450) | 2026.09 | ICLR | Learns decoding block sizes and parallel token selection policies |
+| [Low-Confidence Remasking Traps Flexibility: Realizing Arbitrary-Order Potential for Diverse Rollouts in Diffusion LLMs](https://arxiv.org/abs/2609.34509) | 2026.09 | ICLR | Diagnoses low-confidence remasking bias and diversifies arbitrary-order rollouts |
 | [CoDR: Training-Free Confidence-Drift Remasking for Diffusion Language Models](https://arxiv.org/abs/2610.08833) | 2026.09 | EMNLP Findings | Remasks positions whose confidence drops as surrounding context changes |
 | [Reliable Parallel Decoding in Masked Diffusion Language Models](https://arxiv.org/abs/2609.36452) | 2026.09 | Arxiv | Commits parallel tokens using layerwise stability and final confidence |
-| [Fork-dLLM: Avoiding the Flexibility Trap in Diffusion Language Models](https://arxiv.org/abs/2609.39859) | 2026.09 | NeurIPS Workshop | Routes tokens between parallel decoding and autoregressive fallback |
+| [Fork-dLLM: Avoiding the Flexibility Trap in Diffusion Language Models](https://arxiv.org/abs/2609.39859) | 2026.09 | ICLR | Routes tokens between parallel decoding and autoregressive fallback |
 | [ESWD: Entropy-Stratified Sliding-Window Decoding for Efficient Diffusion Language Models](https://ieeexplore.ieee.org/abstract/document/11716130/) | 2026.09 | IEEE TASLP | Uses token entropy to select updates within a sliding window |
+| [Semantic Diffusion Language Models via Low-Rank Corruption](https://openreview.net/forum?id=KJlx4wRnPJ) | 2026.09 | ICLR | Reallocates token-revision timing with a predictor-corrector sampler |
+| [Dependency-Aware Masking for Parallel Decoding in Masked Diffusion Language Models](https://openreview.net/forum?id=UVFPueQBHL) | 2026.09 | ICLR | Unmasks confidence-ranked independent sets from an attention-derived interaction graph |
+| [Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models](https://openreview.net/forum?id=bm5Bvszv36) | 2026.09 | ICLR | Calibrates token-specific confidence to improve adaptive parallel commitment |
+| [Contextual Commitment for Parallel Masked Diffusion Decoding](https://openreview.net/forum?id=BJw3PRAyUN) | 2026.09 | ICLR | Coordinates token commitment and provisional updates under a dependence budget |
+| [MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference](https://openreview.net/forum?id=injepGU6q2) | 2026.09 | ICLR | Balances remasking transitions and suppresses coupled-token update staleness |
+| [Learning a Reusable Token-Commitment Policy for Diffusion Language Models](https://openreview.net/forum?id=y15RZMsTLJ) | 2026.09 | ICLR | Learns reusable token-commitment policies from future-stable proposals |
 | [Context-Aware Cluster Decoding: Semantic Anchor-Driven Coherence in dMLLMs](https://arxiv.org/abs/2608.22367) | 2026.08 | EMNLP | Uses contextual semantic anchors to group parallel multimodal token reveals; [Code](https://github.com/zhaoyk-sysu/CACD-dMLLM) |
-| [Ripple-Pivot Search: Active Parallel Decoding for Diffusion Large Language Models](https://arxiv.org/abs/2608.11742) | 2026.08 | Arxiv | Searches for informative pivot positions and assignments before parallel decoding |
+| [Ripple-Pivot Search: Active Parallel Decoding for Diffusion Large Language Models](https://arxiv.org/abs/2608.11742) | 2026.08 | ICLR | Searches for informative pivot positions and assignments before parallel decoding |
 | [Dependency-Aware Revocable Decoding for Efficient Diffusion Large Language Model Inference](https://arxiv.org/abs/2608.26574) | 2026.08 | Arxiv | Tracks token dependencies to revoke unreliable parallel commitments |
-| [Visual Information-Guided Parallel Decoding for Diffusion Multimodal Large Language Models](https://arxiv.org/abs/2608.26580) | 2026.08 | Arxiv | Prioritizes parallel decoding positions that attend to visual tokens |
+| [Visual Information-Guided Parallel Decoding for Diffusion Multimodal Large Language Models](https://arxiv.org/abs/2608.26580) | 2026.08 | ICLR | Prioritizes parallel decoding positions that attend to visual tokens |
 | [Information-Guided Frontier Decoding: Contextual Utility-Driven Commitment in dMLLMs](https://arxiv.org/abs/2608.26641) | 2026.08 | EMNLP Findings | Gates multimodal commitments using contextual utility, uncertainty, and structural risk |
 | [TACG: Trajectory-Aware Commit Gating for Diffusion Language Model Decoding](https://arxiv.org/abs/2607.03236) | 2026.07 | Arxiv | Gates token commitment on stability across the denoising trajectory |
 | [Don't Commit Alone: Joint Token Commitment in Diffusion Language Models](https://arxiv.org/abs/2607.04469) | 2026.07 | Arxiv | Delays token commitment until potentially dependent positions can commit jointly |
 | [Reinforcing the Generation Order of Multimodal Masked Diffusion Models](https://arxiv.org/abs/2607.08056) | 2026.07 | Arxiv | Reinforcement-learns reveal order for multimodal generation and understanding |
 | [ST-Veto: Spatio-Temporal Token Veto for Diffusion MLLMs via Taylor Prediction and Visual Grounding](https://arxiv.org/abs/2607.17884) | 2026.07 | ICML | Vetoes unstable or visually unsupported tokens during multimodal decoding |
-| [Rethinking the Generation Order of Block Diffusion Language Models](https://arxiv.org/abs/2607.24306) | 2026.07 | Arxiv | Analyzes a left-to-right decoding bias in block diffusion models |
+| [Rethinking the Generation Order of Block Diffusion Language Models](https://arxiv.org/abs/2607.24306) | 2026.07 | ICLR | Analyzes a left-to-right decoding bias in block diffusion models |
 | [Commit Locally, Exit Globally: Coordinating Adaptive Sampling and Early Exit in Diffusion Language Models](https://arxiv.org/abs/2607.28166) | 2026.07 | Arxiv | Coordinates local adaptive token reveals with sequence-wide early stopping |
 | [Supportive Token Revealing for Fast Diffusion Language Model Decoding](https://arxiv.org/abs/2606.04236) | 2026.06 | AACL | Reveals additional tokens that support confident parallel decoding |
 | [NAVIRA: Decoupled Stochastic Remasking for Masked Diffusion Language Models](https://arxiv.org/abs/2606.06031) | 2026.06 | Arxiv | Separates token unmasking from stochastic selection of remasking positions |
@@ -446,7 +507,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Improving Sampling for Masked Diffusion Models via Information Gain](https://arxiv.org/abs/2602.18176) | 2026.02 | ICML | Selects token updates using expected information gain |
 | [Improving Diffusion Language Model Decoding through Joint Search in Generation Order and Token Space](https://arxiv.org/abs/2601.20339) | 2026.01 | EMNLP | Jointly searches token assignments and generation order using denoising likelihoods |
 | [Diffusion Language Model Inference with Monte Carlo Tree Search](https://arxiv.org/abs/2512.12168v1) | 2025.12 | Arxiv | Uses Monte Carlo tree search to initialize denoising trajectories |
-| [Optimizing Decoding Paths in Masked Diffusion Models by Quantifying Uncertainty](https://arxiv.org/abs/2512.21336v1) | 2025.12 | Arxiv | Scores intermediate uncertainty with denoising entropy to optimize sampling paths |
+| [Optimizing Decoding Paths in Masked Diffusion Models by Quantifying Uncertainty](https://arxiv.org/abs/2512.21336v1) | 2025.12 | NeurIPS | Scores intermediate uncertainty with denoising entropy to optimize sampling paths |
 | [Unlocking the Potential of Diffusion Language Models through Template Infilling](https://arxiv.org/abs/2510.13870) | 2025.10 | ACL 2026 Oral | Generates a template, then fills its open positions with diffusion; [code](https://github.com/JunHoo-Lee/Template-Infilling) |
 | [Don't Let It Fade: Preserving Edits via Token Timestep Allocation](https://arxiv.org/abs/2510.26200) | 2025.10 | NeurIPS | Freezes important edit tokens early through token-specific timestep schedules |
 | [Finish First, Perfect Later: Test-Time Token-Level Cross-Validation for Diffusion Large Language Models](https://arxiv.org/abs/2510.05090v1) | 2025.10 | Arxiv | Cross-validates candidate tokens to refine an initially completed sequence |
@@ -466,6 +527,10 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 5.1 Caching & Memory Strategy
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [Lock Settled Tokens: Accelerating Continuous Diffusion Language Models by Decoupling State Evolution from Recomputation](https://arxiv.org/abs/2612.32271) | 2026.12 | Arxiv | Locks stable continuous token states to reuse Transformer computation |
+| [TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models](https://arxiv.org/abs/2612.26137) | 2026.12 | AAAI | Corrects rotary cache positions after diffusion token insertions and deletions |
+| [HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV](https://arxiv.org/abs/2612.14420) | 2026.12 | Arxiv | Offloads unselected draft KV pages and overlaps selected-page retrieval with verification |
+| [Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models](https://arxiv.org/abs/2612.07680) | 2026.12 | Arxiv | Reuses stable key-value states while supporting token rollback and revision |
 | [Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models](https://arxiv.org/abs/2611.36634) | 2026.11 | NeurIPS Workshop | Reuses expert weights across denoising steps with stable routing |
 | [Mask-Guided KV Cache Eviction in Block Diffusion Language Models](https://arxiv.org/abs/2610.06996) | 2026.10 | Arxiv | KV selection and eviction |
 | [TraceQuery: learning what to recompute from full-denoising trajectory in diffusion language models](https://arxiv.org/abs/2610.33008) | 2026.10 | Arxiv | Predicts which positions to recompute from observed denoising trajectories |
@@ -473,11 +538,13 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [CoTA++: Understanding the Repeat Curse in dMLLMs from an Information Flow Perspective](https://arxiv.org/abs/2610.23290) | 2026.10 | Arxiv | Decode-aware cache refresh |
 | [SampKV: Saliency-Aware Mixed-Precision KV Cache for Efficient Diffusion Language Model Inference](https://aclanthology.org/2026.emnlp-main.1968/) | 2026.10 | EMNLP | Keeps salient key–value states at higher precision in diffusion caches |
 | [Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs](https://arxiv.org/abs/2609.26796) | 2026.09 | NeurIPS | Combines I/O-aware key–value caching and fused kernels for parallel decoding |
+| [SPIRA: Sparse Pre-RoPE Informed Routing Attention for Diffusion Language Models](https://openreview.net/forum?id=ysMKN82UUO) | 2026.09 | ICLR | Shares sparse prefix retrieval across masked queries using pre-RoPE routing |
+| [REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches](https://openreview.net/forum?id=69ScEMmTG7) | 2026.09 | ICLR | Reuses sparse prompt caches with separate prompt and generation refresh schedules |
 | [Archer: Adaptive Reuse of Cached Hidden States for Efficient Rollback in Diffusion Language Models](https://arxiv.org/abs/2608.08086) | 2026.08 | Arxiv | Reuses hidden states during rollback in revocable diffusion decoding |
 | [LaCache: Exact Caching and Precision-Adaptive Inference for Diffusion Large Language Models](https://arxiv.org/abs/2607.16339) | 2026.07 | Arxiv | Combines exact cache reuse with adaptive inference precision |
 | [Prefilling-dLLM: Predictive Prefilling for Long-Context Inference in Diffusion Language Models](https://arxiv.org/abs/2606.10537) | 2026.06 | EMNLP | Caches prefix chunks and retrieves the most relevant during decoding |
 | [HERALD: High-Throughput Block Diffusion LLM Serving via CPU-GPU Cooperative KV Cache Retrieval](https://arxiv.org/abs/2606.21633) | 2026.06 | Arxiv | Offloads block diffusion caches and retrieves sparse attention states cooperatively |
-| [Affix Cache for Diffusion Large Language Models](https://arxiv.org/abs/2608.26140) | 2026.06 | Arxiv | Reuses cached prefix, infix, and suffix spans across requests |
+| [Affix Cache for Diffusion Large Language Models](https://arxiv.org/abs/2608.26140) | 2026.06 | ICLR | Reuses cached prefix, infix, and suffix spans across requests |
 | [Polestar: Drift-Aware Cache Calibration and Token Commitment for Efficient Inference of Diffusion LLMs](https://arxiv.org/abs/2607.14107) | 2026.05 | NeurIPS | Calibrates cache reuse by representation drift and commits stable tokens early; [Code](https://github.com/gt-synergy-lab/Polestar) |
 | [PulseCol: Periodically Refreshed Column-Sparse Attention for Accelerating Diffusion Language Models](https://arxiv.org/abs/2605.20813) | 2026.05 | Arxiv | Accelerates denoising with periodically refreshed column-sparse attention |
 | [Enabling KV Caching of Shared Prefix for Diffusion Language Models (BiCache)](https://arxiv.org/abs/2606.07571) | 2026.05 | EMNLP | Reuses stable shallow-layer key–value states across requests with shared prefixes |
@@ -502,28 +569,33 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 5.2 Decoding & Sampling
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [FlexDLLM: Diffuse When Possible, Autoregress When Necessary](https://www.alphaxiv.org/abs/2612.flexdllm-diffusion-autoregressive-inference) | 2026.12 | ICLR | Switches from parallel diffusion to autoregressive refinement for highly coupled tokens |
+| [AdaELF: Adaptive Sampling for Efficient Embedded Language Flows via Convergence-Aware Early Stopping and $\hat{x}_0$-Decoding](https://arxiv.org/abs/2612.23806) | 2026.12 | AAAI | Stops ELF sampling early using drift in predicted clean embeddings |
 | [Blurring the Block Boundaries: Overlapping Block Denoising for Efficient Diffusion Language Models](https://arxiv.org/abs/2611.14387) | 2026.11 | Arxiv | Overlapping block denoising |
 | [Mask-Pattern Position Augmentation: Training-Free Long-Context Extrapolation for Diffusion LLMs](https://arxiv.org/abs/2611.15029) | 2026.11 | Arxiv | Training-free context extrapolation |
 | [Closing Performance Gap for Diffusion Language Models under Low Inference Budgets](https://arxiv.org/abs/2611.25763) | 2026.11 | Arxiv | Refines editable checkpoints through updated-context refill and trajectory recovery |
 | [One Schedule Does Not Fit All: Adaptive Inference Schedules for Diffusion Language Models](https://arxiv.org/abs/2611.25895) | 2026.11 | Arxiv | Calibrates denoising budgets by task under an explicit error guarantee |
 | [Adaptive Second-Order Solvers for Fast Stochastic Diffusion Sampling](https://arxiv.org/abs/2610.03034) | 2026.10 | Arxiv | Adaptive stochastic solver |
-| [A Step in the Right Place: Understanding and Optimizing Timestep Placement in Continuous Diffusion Language Models](https://arxiv.org/abs/2610.15527) | 2026.10 | Arxiv | Continuous timestep schedules |
-| [PIG: Parallel Inconsistency Guidance for Accelerating Diffusion Language Models](https://arxiv.org/abs/2610.17375) | 2026.10 | Arxiv | Parallel inconsistency guidance |
+| [A Step in the Right Place: Understanding and Optimizing Timestep Placement in Continuous Diffusion Language Models](https://arxiv.org/abs/2610.15527) | 2026.10 | ICLR | Continuous timestep schedules |
+| [PIG: Parallel Inconsistency Guidance for Accelerating Diffusion Language Models](https://arxiv.org/abs/2610.17375) | 2026.10 | ICLR | Parallel inconsistency guidance |
 | [Batch-Paced: Fixed-Budget Batch Decoding in Discrete Diffusion Language Models](https://arxiv.org/abs/2610.17917) | 2026.10 | Arxiv | Batch compute allocation |
 | [HaloBlock: Faster and Better Decoding for Diffusion Large Language Models](https://arxiv.org/abs/2610.17948) | 2026.10 | Arxiv | Entropy-aware block decoding |
 | [One Block Ahead: Promoting Sampler State in Diffusion Language Models](https://arxiv.org/abs/2610.19510) | 2026.10 | Arxiv | Concurrent block denoising |
 | [Value-Informed Schedule Trimming for Accelerated Sequential Monte Carlo Guidance in Discrete Diffusion](https://arxiv.org/abs/2610.20669) | 2026.10 | Arxiv | Sparse guidance schedules |
 | [Query-Efficient Rejection Sampling for Parallel Masked Diffusion](https://arxiv.org/abs/2610.22238) | 2026.10 | Arxiv | Estimates rejection probabilities for parallel unmasking with one sampled increment |
 | [Answering While You Type: Optimizing Time-to-Answer with Streaming Generation](https://arxiv.org/abs/2610.26296) | 2026.10 | Arxiv | Starts generating from partial user input and revises as input arrives |
-| [Keep the Lineages Alive: Diversity-Preserving SMC for Diffusion LLM Decoding](https://arxiv.org/abs/2610.25932) | 2026.10 | Arxiv | Preserves diverse denoising paths through particle resampling and weight floors |
+| [Keep the Lineages Alive: Diversity-Preserving SMC for Diffusion LLM Decoding](https://arxiv.org/abs/2610.25932) | 2026.10 | ICLR | Preserves diverse denoising paths through particle resampling and weight floors |
 | [GRAFT: Restoring the Missing Sampling Interface in Continuous Diffusion Language Models](https://arxiv.org/abs/2610.29136) | 2026.10 | Arxiv | Restores rare-word sampling during continuous denoising with intermediate lexical commitments |
-| [An ODE-based Sampler for Discrete Diffusion Models](https://arxiv.org/abs/2610.40618) | 2026.10 | Arxiv | Discrete probability-flow sampler |
+| [An ODE-based Sampler for Discrete Diffusion Models](https://arxiv.org/abs/2610.40618) | 2026.10 | ICLR | Discrete probability-flow sampler |
 | [RangeSWA: Training-Free Length Extrapolation for Continuous Diffusion Language Models](https://arxiv.org/abs/2610.42084) | 2026.10 | Arxiv | Extends continuous diffusion generation length with range-aware sliding attention |
 | [DiffuPlex: Accelerating Full-Duplex Spoken Dialog Models via Rolling Masked Diffusion](https://arxiv.org/abs/2610.12214) | 2026.10 | Arxiv | Uses rolling masked decoding for concurrent text and audio generation |
 | [Predict, Don't Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models](https://arxiv.org/abs/2609.02108) | 2026.09 | EMNLP | Predicts infill length by probing before running diffusion decoding |
 | [Routing by Reasoning Need: Trajectory-Aware Decoding Control for Diffusion Vision-Language Models](https://arxiv.org/abs/2609.11315) | 2026.09 | EMNLP Findings | Allocates multimodal denoising steps based on an answer's reasoning trajectory |
 | [Rethinking Soft Tokens for Parallel Decoding in Diffusion Language Models](https://arxiv.org/abs/2609.37391) | 2026.09 | Arxiv | Studies how soft token representations affect parallel diffusion sampling |
 | [Self-Repulsive Sampling for Diffusion Language Models](https://arxiv.org/abs/2609.39560) | 2026.09 | Arxiv | Diversifies parallel diffusion generations using commitments from peer samples |
+| [Implicit EOS Density for Online Bidirectional Length Adaptation in Masked Diffusion LLMs](https://openreview.net/forum?id=NWE5oGOrVo) | 2026.09 | ICLR | Adapts masked canvas length using evolving end-of-sequence density |
+| [RETHINKING WORKSPACE CONTROL FOR OPEN-ENDED DIFFUSION LANGUAGE MODELS](https://openreview.net/forum?id=odltECWrHs) | 2026.09 | ICLR | Controls future masked workspace exposure to regulate open-ended generation |
+| [A Method-of-Types Interpretation of Token Distribution Convergence for Denoising Step Reduction in Uniform-State Diffusion LLMs](https://openreview.net/forum?id=2lwe43E1SI) | 2026.09 | ICLR | Uses type-based convergence probabilities to reduce uniform-state denoising steps |
 | [DAVET: Denoising-Aware Visual Evidence Trajectory Allocation for Diffusion Vision-Language Models](https://arxiv.org/abs/2608.01821) | 2026.08 | Arxiv | Allocates visual evidence dynamically across multimodal denoising steps |
 | [CForce: Boosting Parallel Decoding for dLLMs via Consistency Forcing](https://arxiv.org/abs/2608.13925) | 2026.08 | EMNLP | Distills late denoising predictions into earlier stages to increase parallelism |
 | [CAI-DLLM: Convergence Aware Inference for Diffusion Language Models](https://arxiv.org/abs/2608.22646) | 2026.08 | Arxiv | Uses first-step token confidence to allocate denoising computation |
@@ -580,6 +652,9 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 5.3 Distillation, Quantization & Sparsity
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [Student Anchoring for Few-Step Distillation of Unified Masked Diffusion Models](https://arxiv.org/abs/2612.32009) | 2026.12 | Arxiv | Anchors few-step multimodal distillation with lightweight student statistic estimation |
+| [Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models](https://arxiv.org/abs/2612.27657) | 2026.12 | NeurIPS Workshop | Restricts active MoE expert pools according to denoising phases |
+| [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](https://arxiv.org/abs/2612.19852) | 2026.12 | Arxiv | Trains a sparse indexer to select shared history across draft positions |
 | [Bidirectional Centered Score Matching for Discrete Diffusion Distillation](https://arxiv.org/abs/2611.04279) | 2026.11 | Arxiv | Discrete score distillation |
 | [DUET: Dual-Sparse Inference for Block Diffusion Language Models](https://arxiv.org/abs/2611.09239) | 2026.11 | Arxiv | Sparsifies prefix keys and values alongside early denoising queries |
 | [DRAMA: Dissecting Attention Redundancy for Accelerating Multimodal Diffusion Large Language Models](https://arxiv.org/abs/2611.16345) | 2026.11 | NeurIPS | Multimodal attention sparsity |
@@ -589,28 +664,36 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [ITC-MoE: Importance-guided Token-aware Compression for MoE Diffusion Language Models](https://arxiv.org/abs/2610.01296) | 2026.10 | Arxiv | MoE low-rank compression |
 | [Preserving Mathematical Reasoning in Compressed Diffusion Language Models via Trajectory-Aware Low-Rank Approximation](https://arxiv.org/abs/2610.03326) | 2026.10 | Arxiv | Trajectory-aware low-rank compression |
 | [SoloQ: Calibration-Free Quantization for Diffusion Language Models](https://arxiv.org/abs/2610.07121) | 2026.10 | Arxiv | Calibration-free 4-bit quantization |
-| [Omni-Diffusion-Distill: Few-Step Distillation of Unified Multimodal Diffusion Large Language Models](https://arxiv.org/abs/2610.10990) | 2026.10 | Arxiv | Multimodal few-step distillation |
+| [Omni-Diffusion-Distill: Few-Step Distillation of Unified Multimodal Diffusion Large Language Models](https://arxiv.org/abs/2610.10990) | 2026.10 | ICLR | Multimodal few-step distillation |
 | [Different Tasks, Different Timesteps: Temporal Task-Aware Quantization for Diffusion Language Models](https://arxiv.org/abs/2610.31198) | 2026.10 | Arxiv | Allocates activation precision across tasks and denoising steps |
 | [HiLo-RD: Cross-Budget Self-Distillation for Masked Diffusion Language Models](https://arxiv.org/abs/2610.36901) | 2026.10 | Arxiv | Distills high-budget denoising representations into generations with fewer steps |
 | [KV Cache Quantization for Diffusion Language Models](https://arxiv.org/abs/2610.39853) | 2026.10 | EMNLP Findings | KV cache quantization |
 | [Step-dLLM: Adaptive Step-aware Sparse Attention for Efficient Diffusion LLM Inference](https://arxiv.org/abs/2611.01320) | 2026.10 | NeurIPS | Step-aware sparse attention |
-| [Temporal Self-Distillation: Faster Inference in Discrete Diffusion Language Models](https://arxiv.org/abs/2609.15177) | 2026.09 | NeurIPS Workshop | Distills predictions across denoising times on model-generated trajectories |
+| [Temporal Self-Distillation: Faster Inference in Discrete Diffusion Language Models](https://arxiv.org/abs/2609.15177) | 2026.09 | ICLR | Distills predictions across denoising times on model-generated trajectories |
 | [Hesitation-Aware On-Policy Distillation for Diffusion Language Models](https://arxiv.org/abs/2609.33301) | 2026.09 | Arxiv | Distills teacher distributions across all masked positions to capture uncertainty |
 | [JustQuant: You Don't Need Smoothing, SVD, or Rotation for 4-Bit Activation Quantization](https://arxiv.org/abs/2609.33601) | 2026.09 | Arxiv | Trains diffusion models for simple four-bit activation quantization at deployment |
-| [Distribution Matching Distillation for Continuous Diffusion Language Models](https://arxiv.org/abs/2609.40235) | 2026.09 | Arxiv | Distills continuous text denoisers by matching student and teacher distributions |
-| [REFLEX: Rethinking MoE Inference as Refinement-Aware Compute Allocation in Diffusion Language Models](https://arxiv.org/abs/2608.01784) | 2026.08 | Arxiv | Allocates expert computation by refinement needs while preserving the router |
-| [OPTD: On-Policy Transition Distillation with Consistency-Guided Adaptive Compression for Few-Step Diffusion Language Models](https://arxiv.org/abs/2608.02942) | 2026.08 | Arxiv | Distills on-policy transitions with consistency-guided compression for few-step generation |
+| [Distribution Matching Distillation for Continuous Diffusion Language Models](https://arxiv.org/abs/2609.40235) | 2026.09 | ICLR | Distills continuous text denoisers by matching student and teacher distributions |
+| [Understanding and Enabling Score Distillation in Continuous Diffusion Language Models](https://openreview.net/forum?id=EKOJO3jGHl) | 2026.09 | ICLR | Adapts score distillation while preserving noise-dependent variation in generated text |
+| [FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding](https://openreview.net/forum?id=LoTA2X1BKF) | 2026.09 | ICLR | Optimizes independent quantization bases for four-bit speculative draft models |
+| [How to Train Your Latent Flow Map for Few-Step Text Generation](https://openreview.net/forum?id=bPRgkZ2qJC) | 2026.09 | ICLR | Distills latent diffusion into flow maps with aligned decoders |
+| [SwiftDLM: From Trajectory Imitation to Self-Exploration in Diffusion Language Models](https://openreview.net/forum?id=4YH7vRE8JL) | 2026.09 | ICLR | Distills intermediate trajectories before efficiency-aware reinforcement learning |
+| [REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches](https://openreview.net/forum?id=69ScEMmTG7) | 2026.09 | ICLR | Distills dense teachers into students conditioned on approximate cached states |
+| [S²I-dLLM: From Sparsity and Specialization to Adaptive Acceleration in Multimodal Diffusion LLMs](https://openreview.net/forum?id=FZ0RQAyVHY) | 2026.09 | ICLR | Adapts layer, channel, and token computation to multimodal task demands |
+| [REFLEX: Rethinking MoE Inference as Refinement-Aware Compute Allocation in Diffusion Language Models](https://arxiv.org/abs/2608.01784) | 2026.08 | AAAI | Allocates expert computation by refinement needs while preserving the router |
+| [OPTD: On-Policy Transition Distillation with Consistency-Guided Adaptive Compression for Few-Step Diffusion Language Models](https://arxiv.org/abs/2608.02942) | 2026.08 | AAAI | Distills on-policy transitions with consistency-guided compression for few-step generation |
 | [SelFusion: Self-distillation for Diffusion Language Models](https://arxiv.org/abs/2608.22898) | 2026.08 | ACL | Transfers supervision bidirectionally between two modes of a diffusion model |
+| [Loop-Distill: Refining Information Flow in Diffusion Large Language Models](https://openreview.net/forum?id=w9AtxUbfFB) | 2026.08 | ICLR | Distills recurrent shallow-layer masked-state refinement into single-pass diffusion models |
 | [Seeing the End at Step Zero: Accelerating Diffusion MLLMs via MLP Sparsity-Aware Truncation](https://arxiv.org/abs/2607.14557) | 2026.07 | ACM MM | Detects an MLP sparsity boundary for one-shot inference truncation |
 | [Trace-Based On-Policy Distillation for Masked Diffusion Language Models](https://arxiv.org/abs/2607.16872) | 2026.07 | Arxiv | Transfers reasoning from teacher traces on student-generated diffusion trajectories |
 | [Multi-Mask Diffusion Language Models for Few-Step Generation](https://arxiv.org/abs/2607.19686) | 2026.07 | COLM | Introduces multiple mask states and a closed-form few-step training objective |
 | [Neuromorphic Diffusion Language Models: Addressing Compute and Memory Bottlenecks via Sparsity and Block Denoising](https://arxiv.org/abs/2607.24841) | 2026.07 | IEEE SiPS Workshop | Combines sparse computation and block diffusion for neuromorphic inference |
 | [STaR-Quant: State-Time Consistent Post-Training Quantization for Diffusion Large Language Models](https://arxiv.org/abs/2606.04945) | 2026.06 | Arxiv | Calibrates diffusion model quantization across denoising states and times |
 | [FAIR-Calib: Frontier-Aware Instability-Reweighted Calibration for Post-Training Quantization of Diffusion Large Language Models](https://arxiv.org/abs/2606.06547) | 2026.06 | ICML | Reweights quantization calibration toward unstable tokens near the decoding frontier |
-| [TAD: Temporal-Aware Trajectory Self-Distillation for Fast and Accurate Diffusion LLM](https://arxiv.org/abs/2605.09536) | 2026.05 | Arxiv | Self-distills diffusion trajectories with supervision adapted to token timing |
+| [TAD: Temporal-Aware Trajectory Self-Distillation for Fast and Accurate Diffusion LLM](https://arxiv.org/abs/2605.09536) | 2026.05 | ICLR | Self-distills diffusion trajectories with supervision adapted to token timing |
 | [Infinite Mask Diffusion for Few-Step Distillation](https://arxiv.org/abs/2605.10518) | 2026.05 | ICML | Introduces stochastic infinite-state masks to distill few-step generators |
 | [Self-Distilled Trajectory-Aware Boltzmann Modeling for Diffusion Language Models](https://arxiv.org/abs/2605.11854) | 2026.05 | Arxiv | Ranks self-generated denoising trajectories with a Boltzmann training objective |
 | [DiLaDiff: Distilled Latent-Augmented Diffusion for Language Modeling](https://arxiv.org/abs/2605.23605) | 2026.05 | NeurIPS | Adds semantic latents and consistency distillation for faster masked generation |
+| [Trajectory as the Teacher: Few-Step Discrete Flow Matching via Energy-Navigated Distillation](https://arxiv.org/abs/2605.07924) | 2026.05 | NeurIPS | Distills energy-shaped discrete flow trajectories into few-step language generators |
 | [FastDiSS: Few-step Match Many-step Diffusion Language Model on Sequence-to-Sequence Generation](https://arxiv.org/abs/2604.05551) | 2026.04 | ACL Findings | Distills many-step sequence-to-sequence diffusion while addressing self-conditioning errors |
 | [On the Quantization Robustness of Diffusion Language Models in Coding Benchmarks](https://arxiv.org/abs/2604.20079) | 2026.04 | Arxiv | Tests GPTQ and Hessian-aware post-training quantization on diffusion coding models |
 | [Turning the TIDE: Cross-Architecture Distillation for Diffusion Large Language Models](https://arxiv.org/abs/2604.26951) | 2026.04 | Arxiv | Distills diffusion language models across different student and teacher architectures |
@@ -630,6 +713,11 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models](https://arxiv.org/abs/2612.27657) | 2026.12 | NeurIPS Workshop | Batches nearby denoising phases to increase cross-request expert reuse |
+| [ChronoServe: High-Throughput Serving for Block-Diffusion Large Language Models](https://arxiv.org/abs/2612.21600) | 2026.12 | Arxiv | Schedules block-diffusion serving around dynamic denoising steps and multi-GPU throughput |
+| [BASIL: Breaking the Autoregressive Bandwidth Limit with Co-Designed Speculative Inference on Edge FPGAs](https://arxiv.org/abs/2612.19859) | 2026.12 | Arxiv | Co-designs FPGA processing engines for DFlash drafting and target verification |
+| [dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving](https://arxiv.org/abs/2612.13541) | 2026.12 | Arxiv | Preempts layerwise cache refreshes to share GPU multiprocessors elastically |
+| [Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10463) | 2026.12 | Arxiv | Optimizes batching, committed-token reuse, and communication in diffusion MoE serving |
 | [Split-KV: Efficient Context Parallelism for Training Diffusion Drafters](https://arxiv.org/abs/2611.05926) | 2026.11 | Arxiv | Distributes drafter training while keeping key–value shards local across ranks |
 | [The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler](https://arxiv.org/abs/2611.21852) | 2026.11 | NeurIPS Workshop | MoE sampler kernels |
 | [SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches](https://arxiv.org/abs/2611.35534) | 2026.11 | Arxiv | Compressed drafter-training caches |
@@ -640,19 +728,19 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [DWISE: Denoising Workload-Informed Scheduling Engine](https://arxiv.org/abs/2610.39852) | 2026.10 | Arxiv | Schedules serving requests using predicted denoising workloads |
 | [Hardware Acceleration of Block-Diffusion LLM for Edge Devices](https://arxiv.org/abs/2609.01084) | 2026.09 | Arxiv | Designs hardware for single-stream block diffusion inference on edge devices |
 | [Epoch: Compiling Diffusion Blocks for Sparse MoE Serving](https://arxiv.org/abs/2609.09748) | 2026.09 | Arxiv | Compiles diffusion blocks into execution plans for sparse expert serving |
-| [Block Parallelism For Efficient Distributed Long-Context Diffusion Language Model Training](https://arxiv.org/abs/2609.19242) | 2026.09 | NeurIPS Workshop | Distributes corrupted-block computation across ranks for long-context diffusion training |
+| [Block Parallelism For Efficient Distributed Long-Context Diffusion Language Model Training](https://arxiv.org/abs/2609.19242) | 2026.09 | ICLR | Distributes corrupted-block computation across ranks for long-context diffusion training |
 | [OLED-MoE: Accelerating MoE-Based dLLM Inference via Inter-Iteration Locality-Aware Expert Offloading](https://arxiv.org/abs/2609.33385) | 2026.09 | EuroSys | Retains experts across denoising iterations to reduce offloading costs |
 | [Faster Block-Diffusion Serving with Distribution-Free Risk Guarantees](https://arxiv.org/abs/2609.33887) | 2026.09 | Arxiv | Calibrates block diffusion serving configurations with distribution-free risk guarantees |
-| [Denoising Surface: Modeling and Predicting Inference Cost for Diffusion LLM Serving](https://arxiv.org/abs/2610.00499) | 2026.09 | Arxiv | Predicts serving cost from a block-by-step map of denoising work |
+| [Denoising Surface: Modeling and Predicting Inference Cost for Diffusion LLM Serving](https://arxiv.org/abs/2610.00499) | 2026.09 | ICLR | Predicts serving cost from a block-by-step map of denoising work |
 | [Serving Masked Diffusion LLMs: Characterization and Design Principles from Real Hardware](https://arxiv.org/abs/2608.23807) | 2026.08 | Arxiv | Measures serving bottlenecks on hardware and derives a batching timeout |
 | [FlashDrive: Flash Vision-Language-Action Inference for Autonomous Driving](https://arxiv.org/abs/2608.12932) | 2026.08 | Arxiv | Co-designs the inference pipeline for autonomous-driving vision–language–action models |
-| [TailSieve: Partial-Rollout-Guided Tail Routing for LLM Rollouts](https://arxiv.org/abs/2608.22788) | 2026.08 | Arxiv | Routes slow inference requests and allocates replicas from partial rollouts |
+| [TailSieve: Partial-Rollout-Guided Tail Routing for LLM Rollouts](https://arxiv.org/abs/2608.22788) | 2026.08 | ICLR | Routes slow inference requests and allocates replicas from partial rollouts |
 | [Sangam: Efficiently Serving Diffusion LLMs with the AR Stack](https://arxiv.org/abs/2607.04206) | 2026.07 | Arxiv | Adapts autoregressive serving infrastructure for cached block diffusion inference |
 | [BlockServe: Block-Grained Continuous Batching for High-Throughput Diffusion LLM Serving](https://arxiv.org/abs/2607.08930) | 2026.07 | Arxiv | Continuously batches requests and evicts completions at diffusion block boundaries |
 | [Efficient On-Device Diffusion LLM Inference with Mobile NPU](https://arxiv.org/abs/2606.13740) | 2026.06 | Arxiv | Coordinates cache reuse and speculative decoding for mobile NPU inference |
 | [DiLaServe: High SLO Attainment Serving for Diffusion Language Models](https://arxiv.org/abs/2606.29094) | 2026.06 | Arxiv | Schedules diffusion inference across a cluster against service-level objectives |
 | [dlmserve](https://github.com/iOptimizeThings/dlmserve) | 2026.05 | Repo | Serves LLaDA models with step-level batching and an OpenAI-compatible API |
-| [TIDE: Efficient and Lossless MoE Diffusion LLM Inference with I/O-aware Expert Offload](https://arxiv.org/abs/2605.20179) | 2026.05 | Arxiv | Offloads mixture-of-experts weights by exploiting activation stability across denoising |
+| [TIDE: Efficient and Lossless MoE Diffusion LLM Inference with I/O-aware Expert Offload](https://arxiv.org/abs/2605.20179) | 2026.05 | ICLR | Offloads mixture-of-experts weights by exploiting activation stability across denoising |
 | [FOCUS: DLLMs Know How to Tame Their Compute Bound](https://arxiv.org/abs/2601.23278) | 2026.01 | ICML | Evicts tokens from active computation to increase diffusion inference throughput |
 | [dInfer: An Efficient Inference Framework for Diffusion Language Models](https://arxiv.org/abs/2510.08666v2) | 2025.10 | Arxiv | Decouples model execution and sampling in a modular diffusion inference framework |
 | [JetEngine (SDAR)](https://github.com/JetAstra/SDAR) | 2025.10 | Repo | Serves SDAR block diffusion through a lightweight high-throughput inference engine |
@@ -664,9 +752,35 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding](https://arxiv.org/abs/2612.30324) | 2026.12 | ICLR | Retrieves relevant long-video context dynamically for DFlash draft attention |
+| [DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling](https://arxiv.org/abs/2612.30164) | 2026.12 | ECCV | Speculates sliding diffusion blocks and verifies consistency across consecutive trajectories |
+| [TriAD: A Tri-Mode Autoregressive-Diffusion Language Model](https://arxiv.org/abs/2612.29567) | 2026.12 | Arxiv | Uses shallow diffusion drafting with causal verification and shared prefix caches |
+| [ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference](https://arxiv.org/abs/2612.26034) | 2026.12 | Arxiv | Recovers target-supported sibling branches from rejected DFlash draft trees |
+| [Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding](https://arxiv.org/abs/2612.26162) | 2026.12 | Arxiv | Calibrates draft-tree scores and separates prefix from masked-suffix verification |
+| [OVERTONE: Decoupling Block-Diffusion Proposals from Evolving Autoregressive Backbones](https://arxiv.org/abs/2612.25785) | 2026.12 | Arxiv | Decouples block-diffusion proposals from frozen autoregressive targets using lightweight adapters |
+| [LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models](https://arxiv.org/abs/2612.26350) | 2026.12 | Arxiv | Denoises temporary noise positions in shallow loops and reuses repeated suffixes |
+| [DSpruce: Shortlist-Restricted Serial Correction for Parallel Block Speculative Decoding](https://arxiv.org/abs/2612.25909) | 2026.12 | Arxiv | Serially corrects shortlisted masked draft candidates before building large trees |
+| [Zero Entropy Speculative Decoding](https://arxiv.org/abs/2612.25280) | 2026.12 | Arxiv | Fixes sampling randomness to improve speculation with a DFlash 2 drafter |
+| [SpeCo: Unifying Draft Model Training for Speculative Decoding](https://arxiv.org/abs/2612.23918) | 2026.12 | Arxiv | Unifies diffusion drafter training with online policy co-training and multiple backends |
+| [Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding](https://arxiv.org/abs/2612.23699) | 2026.12 | Arxiv | Fuses target features and mixes draft slots across diffusion drafter architectures |
+| [DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding](https://arxiv.org/abs/2612.23924) | 2026.12 | Arxiv | Combines retrieved continuations with neural diffusion draft candidates under shared budgets |
+| [SoloSpec: Turning Any LLM into Its Own Diffusion Drafter](https://arxiv.org/abs/2612.23239) | 2026.12 | Arxiv | Adapts attention with switchable LoRA for bidirectional self-drafting and causal verification |
+| [When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE](https://arxiv.org/abs/2612.19754) | 2026.12 | Arxiv | Tests speculation-consistent verifier alignment and contracted co-distilled diffusion drafters |
+| [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](https://arxiv.org/abs/2612.19852) | 2026.12 | Arxiv | Batches context retrieval across diffusion draft layers to accelerate speculation |
+| [BASIL: Breaking the Autoregressive Bandwidth Limit with Co-Designed Speculative Inference on Edge FPGAs](https://arxiv.org/abs/2612.19859) | 2026.12 | Arxiv | Matches diffusion draft blocks and training distributions to hardware deployment |
+| [PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding](https://arxiv.org/abs/2612.18073) | 2026.12 | Arxiv | Previews target-cache paths and redrafts Domino subtrees before verification |
+| [LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models](https://arxiv.org/abs/2612.19204) | 2026.12 | Arxiv | Prunes target experts within speculative verification windows for DFlash and MTP |
+| [Reducing Verification and Drafting Costs in Lossless Speculative Decoding](https://arxiv.org/abs/2612.17739) | 2026.12 | Arxiv | Combines sparse DSpark drafting with graph-aware verification budgets and calibration |
+| [VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents](https://arxiv.org/abs/2612.14598) | 2026.12 | Arxiv | Compacts multimodal agent histories and rectifies features for speculative drafting |
+| [HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV](https://arxiv.org/abs/2612.14420) | 2026.12 | Arxiv | Selects distant evidence using target attention to improve diffusion draft acceptance |
+| [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10513) | 2026.12 | Arxiv | Allocates forest verification budgets across recurrent depths with DFlash 2 |
+| [HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding](https://arxiv.org/abs/2612.06227) | 2026.12 | Arxiv | Overlaps drafting and verification using verifier-guided next-block proposals |
+| [DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR](https://arxiv.org/abs/2612.04814) | 2026.12 | ICLR | Trains a cache-sharing diffusion adapter using acceptance-aligned reinforcement learning |
+| [LoopD: Diffusion Drafting for Looped Language Models](https://arxiv.org/abs/2612.03418) | 2026.12 | Arxiv | Drafts future tokens with shallow diffusion loops and overlaps tree verification |
+| [Far, Not Just Long: What Limits Long-Context Speculative Decoding](https://arxiv.org/abs/2612.03576) | 2026.12 | Arxiv | Retrieves distant evidence within the effective range of diffusion drafters |
 | [SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding](https://arxiv.org/abs/2611.02846) | 2026.11 | Arxiv | Parallelizes on-policy drafter sampling and teacher supervision across branches |
 | [Hybrid Spark: Adaptive Speculative Decoding That Lets the Content Choose the Drafter](https://arxiv.org/abs/2611.05611) | 2026.11 | Arxiv | Chooses between a DSpark diffusion drafter and n-gram proposals |
-| [D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding](https://arxiv.org/abs/2611.06425) | 2026.11 | Arxiv | Asynchronous diffusion drafting |
+| [D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding](https://arxiv.org/abs/2611.06425) | 2026.11 | ICLR | Asynchronous diffusion drafting |
 | [SpecCTMC: Exact Speculative Simulation of Diffusion Language Model Continuous-Time Markov Chains](https://arxiv.org/abs/2611.08362) | 2026.11 | Arxiv | Exact CTMC speculation |
 | [D-REAL: Acceptance-Length Optimization with Unbiased Gradients for Speculative Decoding](https://arxiv.org/abs/2611.10432) | 2026.11 | Arxiv | Drafter RL, accepted length |
 | [D3Tree: Learning to Prune Block-Diffusion Draft Trees for Efficient Verification](https://arxiv.org/abs/2611.11371) | 2026.11 | Arxiv | Learned draft-tree pruning |
@@ -689,21 +803,22 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://arxiv.org/abs/2611.36290) | 2026.11 | Arxiv | Combines phase-specific speculative decoding and visual pruning for GUI agents |
 | [Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU](https://arxiv.org/abs/2611.35587) | 2026.11 | Arxiv | Verifies DFlash draft trees with in-call cache repair on NPUs |
 | [DMTP: A Better First Token for Block Drafting via MTP](https://arxiv.org/abs/2611.37561) | 2026.11 | Arxiv | MTP and DFlash |
-| [Parallel-Parallel Speculative Decoding](https://arxiv.org/abs/2611.37439) | 2026.11 | Arxiv | Overlaps looped masked drafting with target-model verification |
+| [Parallel-Parallel Speculative Decoding](https://arxiv.org/abs/2611.37439) | 2026.11 | ICLR | Overlaps looped masked drafting with target-model verification |
 | [HybridSpec: Throughput-Aware Speculative Decoding for Hybrid GDN-MoE Models](https://arxiv.org/abs/2611.04055) | 2026.11 | Arxiv | Adapts verification length for DFlash drafts on hybrid targets |
+| [Arbora: Candidate-Aware Mixture of Speculators for Block Diffusion Drafters](https://arxiv.org/abs/2611.38735) | 2026.11 | Arxiv | Reranks DFlash 2 candidate paths with a mixture of speculators |
 | [SpecFold: Folding Multi-Branch Redundancy for Faster Speculative Decoding in Diffusion Language Models](https://arxiv.org/abs/2610.04875) | 2026.10 | Arxiv | Shares redundant branch states during multi-branch speculative verification |
 | [OCRia-1 Technical Report (DFlash 2)](https://arxiv.org/abs/2611.00092) | 2026.10 | Arxiv | Uses dynamic programming to select DFlash 2 drafts for document OCR; [§E.2](https://arxiv.org/html/2611.00092#A5.SS2) |
 | [DRelay: Global Draft Context for Prefix-Aware Parallel Speculative Decoding Repair](https://arxiv.org/abs/2610.01439) | 2026.10 | Arxiv | Repairs masked-block draft paths using cross-position candidate evidence |
 | [SharpDraft: Accelerating Long-Context Speculative Decoding with Cardinality-Aware Query Scaling](https://arxiv.org/abs/2610.05106) | 2026.10 | Arxiv | Long-context draft attention |
 | [AdaSpark: Adaptive DSpark with Online Learning for Tree Verification and N-gram Fill](https://arxiv.org/abs/2610.05774) | 2026.10 | Arxiv | Online verification scheduling |
-| [D-Loop: Looped Diffusion Drafting for Speculative Decoding](https://arxiv.org/abs/2610.06011) | 2026.10 | Arxiv | Looped diffusion drafter |
-| [DLoop: Looped Speculative Decoding](https://arxiv.org/abs/2610.07659) | 2026.10 | Arxiv | Looped draft verification |
-| [Training Parallel Speculative Draft Models by Directly Minimizing Expected Decoding Rounds](https://arxiv.org/abs/2610.10411) | 2026.10 | Arxiv | Expected decoding rounds |
+| [D-Loop: Looped Diffusion Drafting for Speculative Decoding](https://arxiv.org/abs/2610.06011) | 2026.10 | ICLR | Looped diffusion drafter |
+| [DLoop: Looped Speculative Decoding](https://arxiv.org/abs/2610.07659) | 2026.10 | ICLR | Looped draft verification |
+| [Training Parallel Speculative Draft Models by Directly Minimizing Expected Decoding Rounds](https://arxiv.org/abs/2610.10411) | 2026.10 | ICLR | Expected decoding rounds |
 | [Factorization-Guided Training and Inference for Diffusion-Drafted Speculative Decoding](https://arxiv.org/abs/2610.23935) | 2026.10 | Arxiv | Uses complementary factorizations to guide diffusion drafting and verification |
 | [Contextual Correction of Parallel Drafts for Speculative Decoding](https://arxiv.org/abs/2610.12570) | 2026.10 | Arxiv | DFlash draft correction |
 | [ReaDy: Recurrent States as Dynamic Context for Speculative Drafting in Hybrid Linear Attention Large Language Models](https://arxiv.org/abs/2610.20503) | 2026.10 | Arxiv | Recurrent target states |
 | [TreeSpark: Learning to Draft the Trees You Verify for Speculative Decoding](https://arxiv.org/abs/2610.20175) | 2026.10 | Arxiv | Trains a semi-autoregressive drafter on tree-verification outcomes |
-| [On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction](https://arxiv.org/abs/2610.22543) | 2026.10 | Arxiv | Predicts commitment order to accelerate speculative diffusion decoding |
+| [On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction](https://arxiv.org/abs/2610.22543) | 2026.10 | ICLR | Predicts commitment order to accelerate speculative diffusion decoding |
 | [PV-Decoding: Progressive Verification Decoding with Decode Gating for Diffusion Language Models](https://arxiv.org/abs/2610.24722) | 2026.10 | EMNLP Findings | Progressively verifies block diffusion drafts using confidence gating |
 | [DStill: Trajectory Consistency Distillation for Accelerated One-Step Drafting in Block Diffusion Speculative Decoding](https://arxiv.org/abs/2610.27379) | 2026.10 | Arxiv | One-step drafter distillation |
 | [ReAnchor: Reusing Rejected Verifier States for Diffusion Drafting](https://arxiv.org/abs/2610.26531) | 2026.10 | Arxiv | Reuses rejected verifier states to draft blocks from shifted positions |
@@ -712,38 +827,47 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Multi-Draft On-Policy Distillation for Diffusion Drafters](https://arxiv.org/abs/2610.37778) | 2026.10 | Arxiv | Distills diffusion drafts using supervision from multiple candidate prefixes |
 | [TraceSpec: Understanding and Improving Speculative Decoding for LLM Agents](https://arxiv.org/abs/2610.41177) | 2026.10 | Arxiv | Uses agent rollout trajectories to guide adaptive drafter training |
 | [DFlow: Enabling Verifier Information Flow in Block Diffusion Speculative Decoding](https://arxiv.org/abs/2609.06498) | 2026.09 | Arxiv | Transfers hidden information from the verifier across drafting rounds |
-| [Carryover Drafting: Recycling Rejected States for Speculative Decoding](https://arxiv.org/abs/2609.14717) | 2026.09 | Arxiv | Recycles rejected verification states to condition subsequent speculative drafts |
-| [H-Spec: Parallel Speculative Decoding Without a Drafter-Side KV Cache](https://arxiv.org/abs/2609.24197) | 2026.09 | Arxiv | Combines target cache and hidden states without a separate drafter cache |
-| [When Parallel Drafter Meets Parallel Speculative Decoding](https://arxiv.org/abs/2609.27396) | 2026.09 | Arxiv | Guarantees overlap between parallel drafting and verification in each round |
-| [From Position Risks to Block Survival: Faster Generation for Diffusion Language Models](https://arxiv.org/abs/2609.33390) | 2026.09 | Arxiv | Trains and selects draft proposals to maximize verified block progress |
+| [Carryover Drafting: Recycling Rejected States for Speculative Decoding](https://arxiv.org/abs/2609.14717) | 2026.09 | ICLR | Recycles rejected verification states to condition subsequent speculative drafts |
+| [H-Spec: Parallel Speculative Decoding Without a Drafter-Side KV Cache](https://arxiv.org/abs/2609.24197) | 2026.09 | ICLR | Combines target cache and hidden states without a separate drafter cache |
+| [When Parallel Drafter Meets Parallel Speculative Decoding](https://arxiv.org/abs/2609.27396) | 2026.09 | ICLR | Guarantees overlap between parallel drafting and verification in each round |
+| [From Position Risks to Block Survival: Faster Generation for Diffusion Language Models](https://arxiv.org/abs/2609.33390) | 2026.09 | ICLR | Trains and selects draft proposals to maximize verified block progress |
 | [Tsubame: Tree Replay for Diffusion-Based Speculative Decoding](https://arxiv.org/abs/2609.33652) | 2026.09 | Arxiv | Replays draft trees for stochastic diffusion-based speculative decoding |
 | [Reciprocal Guidance: Orchestrating Draft and Verify Budgets for Advancing the Diffusion-AR Self-Speculation Frontier](https://arxiv.org/abs/2609.34388) | 2026.09 | Arxiv | Adapts draft and verification budgets to changing serving load |
-| [BV Loss: Block Verification-Aware Loss for Block Diffusion Speculative Decoding](https://arxiv.org/abs/2609.34832) | 2026.09 | Arxiv | Trains block drafters to maximize expected accepted prefix length |
-| [Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding](https://arxiv.org/abs/2609.36173) | 2026.09 | Arxiv | Injects causal information across draft layers to improve token dependencies |
+| [BV Loss: Block Verification-Aware Loss for Block Diffusion Speculative Decoding](https://arxiv.org/abs/2609.34832) | 2026.09 | ICLR | Trains block drafters to maximize expected accepted prefix length |
+| [Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding](https://arxiv.org/abs/2609.36173) | 2026.09 | ICLR | Injects causal information across draft layers to improve token dependencies |
 | [LongSpark: Efficient speculative decoding with a fixed-cost parallel drafter](https://arxiv.org/abs/2609.37029) | 2026.09 | Arxiv | Keeps drafting cost fixed using multiscale summaries of verifier states |
 | [DScale: Scaling Block-Diffusion Speculative Decoding with Adaptive Verification](https://arxiv.org/abs/2609.37532) | 2026.09 | Arxiv | Adapts verification while preserving the block drafter and draft length |
-| [DEdit: Iterative Draft Editing for Speculative Decoding](https://arxiv.org/abs/2609.38510) | 2026.09 | Arxiv | Drafts by parallel unmasking and iteratively edits speculative token proposals |
+| [DEdit: Iterative Draft Editing for Speculative Decoding](https://arxiv.org/abs/2609.38510) | 2026.09 | ICLR | Drafts by parallel unmasking and iteratively edits speculative token proposals |
 | [Recovering Off-Policy Supervision for Speculative Decoding](https://arxiv.org/abs/2609.38795) | 2026.09 | Arxiv | Recovers supervision for off-policy speculative drafts with training rollouts |
-| [UBTree: Parallel Tree Drafting via Unigram and Bigram Models for Speculative Decoding](https://arxiv.org/abs/2609.39972) | 2026.09 | Arxiv | Builds draft trees from DFlash proposals with bigram scoring |
+| [UBTree: Parallel Tree Drafting via Unigram and Bigram Models for Speculative Decoding](https://arxiv.org/abs/2609.39972) | 2026.09 | ICLR | Builds draft trees from DFlash proposals with bigram scoring |
 | [Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding](https://arxiv.org/abs/2609.26638) | 2026.09 | Arxiv | Drafts document OCR tokens with diffusion and verifies them autoregressively |
-| [xPress: Parallel Refinement for Diffusion Drafters in Speculative Decoding](https://arxiv.org/abs/2608.02438) | 2026.08 | Arxiv | Refines parallel diffusion drafts with a lightweight causal model |
+| [Request Forest: Jointly Growing Verification Trees for Speculative Decoding](https://openreview.net/forum?id=NzEMaGTbQ8) | 2026.09 | ICLR | Allocates DFlash2 verification trees across concurrent requests by path priorities |
+| [ReDraft: Your Verifier Is Secretly a Depth Supervisor for Recurrent Speculative Decoding](https://openreview.net/forum?id=uu9k80L7nK) | 2026.09 | ICLR | Allocates recurrent DFlash drafter depth using verifier-derived acceptance curves |
+| [FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding](https://openreview.net/forum?id=LoTA2X1BKF) | 2026.09 | ICLR | Calibrates low-bit diffusion drafters to preserve verifier-accepted token prefixes |
+| [SPEAR: Exact Self-Speculative Sampling from the Autoregressive-Order Policy of Diffusion Language Models](https://openreview.net/forum?id=lueiowOZZ7) | 2026.09 | ICLR | Verifies parallel drafts against exact autoregressive-order diffusion conditionals |
+| [D2-SD: Accelerating Speculative Decoding with Dual Diffusion Draft Models](https://openreview.net/forum?id=M8d3T9zDTc) | 2026.09 | ICLR | Uses dual diffusion draft models to diversify verified token continuations |
+| [SpecGrove: Reusable Tree Capacity for Concurrent Diffusion Speculation](https://openreview.net/forum?id=kUybwAFqOH) | 2026.09 | ICLR | Allocates nested verification-tree tiers across concurrent DFlash requests |
+| [Branch-Jacobi: Prefix-Conditioned Multi-Pass Drafting for Speculative Decoding](https://openreview.net/forum?id=6lDsDQnFPa) | 2026.09 | ICLR | Refines DFlash proposals with packed prefix-conditioned branches before target verification |
+| [SAS: Scaling Speculative Drafting for Efficient 1T LLM Serving with Semi-Autoregressive Decoding](https://openreview.net/forum?id=RARM3oKsSJ) | 2026.09 | ICLR | Scales DFlash drafting through repeated causal groups and shared-weight rounds |
+| [xPress: Parallel Refinement for Diffusion Drafters in Speculative Decoding](https://arxiv.org/abs/2608.02438) | 2026.08 | ICLR | Refines parallel diffusion drafts with a lightweight causal model |
 | [DBLAST: Dependent Block Drafting for Stochastic Speculative Decoding](https://arxiv.org/abs/2608.05448) | 2026.08 | Arxiv | Models dependencies between draft tokens for stochastic speculative verification |
 | [LibraSpec: Dynamic Diffusion-Based Speculative Decoding via Marginal-Gain-Driven Optimization](https://arxiv.org/abs/2608.08721) | 2026.08 | Arxiv | Chooses draft length by balancing marginal gain and verification cost |
 | [From Positionwise Confidence to Prefix Scheduling: Verifier Skipping in Speculative Decoding](https://arxiv.org/abs/2608.14787) | 2026.08 | EMNLP Workshop | Compares confidence signals for committing speculative prefixes without verification |
-| [LiLiCorr: Lightweight Likelihood Correlation of Parallel Drafts for Speculative Decoding](https://arxiv.org/abs/2608.20530) | 2026.08 | Arxiv | Correlates per-position diffusion marginals with a lightweight likelihood model |
+| [LiLiCorr: Lightweight Likelihood Correlation of Parallel Drafts for Speculative Decoding](https://arxiv.org/abs/2608.20530) | 2026.08 | ICLR | Correlates per-position diffusion marginals with a lightweight likelihood model |
 | [Trajectory-Level Speculative Decoding for Diffusion Language Models](https://arxiv.org/abs/2608.27514) | 2026.08 | ICML | Builds and verifies speculative denoising trajectories through confidence-stratified tree search |
 | [ReTrace: Rejected-Trajectory Conditioning for Speculative Decoding](https://arxiv.org/abs/2608.29748) | 2026.08 | Arxiv | Conditions later speculative drafts on information from rejected trajectories |
 | [From Chains to Trees: Parent-Conditioned Drafting for Semi-Autoregressive Speculative Decoding](https://arxiv.org/abs/2608.02123) | 2026.08 | Arxiv | Reuses parent-conditioned predictions to build speculative draft trees |
-| [Approximate Speculative Decoding](https://arxiv.org/abs/2608.03447) | 2026.08 | Arxiv | Selects the longest acceptable speculative prefix under an error budget |
+| [Approximate Speculative Decoding](https://arxiv.org/abs/2608.03447) | 2026.08 | AAAI | Selects the longest acceptable speculative prefix under an error budget |
 | [TreeSpark: Calibrated, Load-Adaptive Draft Trees for Semi-Autoregressive Speculative Decoding](https://arxiv.org/abs/2609.22098) | 2026.08 | Arxiv | Calibrates tree edge acceptance and adapts draft trees to load |
 | [DARTree: Speculative Diffusion Decoding with Autoregressive Draft Trees](https://arxiv.org/abs/2608.13524) | 2026.08 | Arxiv | Extends a pretrained autoregressive correction head to tree drafting |
 | [Verification-Aware Training for Speculative Decoding](https://arxiv.org/abs/2608.30135) | 2026.08 | NeurIPS | Trains DFlash and EAGLE-3 on simulated verifier acceptance outcomes |
 | [Vision Is Not Overhead: One-Pass Block Drafting for Lossless Speculative Decoding in Vision-Language Models](https://arxiv.org/abs/2609.00355) | 2026.08 | Arxiv | Drafts visual-language token blocks in one pass for lossless speculation |
 | [DominoTree: Conditional Tree-Structured Drafting with Domino for Speculative Decoding](https://arxiv.org/abs/2607.08642) | 2026.07 | Arxiv | Builds conditional speculative draft trees with a Domino drafter |
-| [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](https://arxiv.org/abs/2607.19223) | 2026.07 | Arxiv | Distills adaptive diffusion drafters on their own speculative rollouts |
+| [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](https://arxiv.org/abs/2607.19223) | 2026.07 | ICLR | Distills adaptive diffusion drafters on their own speculative rollouts |
 | [AngelSpec: Towards Real-World High Performance Inference with Speculative Decoding](https://arxiv.org/abs/2607.25852) | 2026.07 | Arxiv | Jointly trains multi-token and block-parallel speculative drafting modes |
 | [DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation](https://arxiv.org/abs/2607.05147) | 2026.07 | Arxiv | Adds causal correction and adaptive verification to a DFlash backbone |
 | [Nemotron-Labs-Diffusion: A Tri-Mode Language Model Unifying Autoregressive, Diffusion, and Self-Speculation Decoding](https://arxiv.org/abs/2607.05722) | 2026.07 | EMNLP | Drafts with diffusion and verifies autoregressively using the same model |
+| [Trees from Marginals: Autoregressive drafting with factorized priors](https://arxiv.org/abs/2607.06763) | 2026.07 | ICLR | Conditions autoregressive tree proposals on pretrained DFlash token marginals |
 | [Cost-Aware Diffusion Draft Trees for Speculative Decoding](https://arxiv.org/abs/2606.01813) | 2026.06 | Arxiv | Optimizes speculative draft trees for accepted tokens per unit time |
 | [DFlare: Scaling Up Draft Capacity for Block Diffusion Speculative Decoding](https://arxiv.org/abs/2606.02091) | 2026.06 | EMNLP | Gives each speculative draft layer its own fused target features |
 | [SimSD: Simple Speculative Decoding in Diffusion Language Models](https://arxiv.org/abs/2606.02544) | 2026.06 | NeurIPS | Uses plug-in attention masking for training-free diffusion speculation |
@@ -772,29 +896,41 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 6.1 Multi-modal dLLMs
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](https://arxiv.org/abs/2612.30448) | 2026.12 | Arxiv | Unifies raw-pixel flow modeling with confidence-gated parallel text decoding |
+| [DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling](https://arxiv.org/abs/2612.30164) | 2026.12 | ECCV | Generates document markup through a hybrid diffusion trajectory decoder |
+| [Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking](https://arxiv.org/abs/2612.27166) | 2026.12 | Arxiv | Prioritizes multimodally important tokens to strengthen diffusion VLM alignment |
+| [Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal Diffusion Language Models](https://arxiv.org/abs/2612.11920) | 2026.12 | Arxiv | Carries denoising attention residuals across steps after removing progress signals |
+| [The Canvas Reads the Tail: Diagnosing and Fixing Stopping in Masked-Diffusion VLMs for Table-to-LaTeX](https://arxiv.org/abs/2612.08794) | 2026.12 | Arxiv | Randomizes padding tails to reduce canvas-dependent stopping errors in table parsing |
+| [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732) | 2026.12 | Arxiv | Unifies continuous text and image diffusion to align training gradients |
+| [Flux Learns to Write](https://arxiv.org/abs/2612.06439) | 2026.12 | Arxiv | Adapts multimodal diffusion transformers to grounded blockwise text generation |
 | [PATTS: Parallel-Aware Test-Time Scaling for Thought-Image Generation in Multimodal Discrete Diffusion LLMs](https://arxiv.org/abs/2611.04948) | 2026.11 | WACV | Thought-image test-time scaling |
+| [StreamDLM: Streaming Video Understanding with Diffusion Large Language Model](https://arxiv.org/abs/2611.38688) | 2026.11 | Arxiv | Introduces streaming block-diffusion video understanding with gated responses and context packing |
+| [Positive, Negative, or Unmentioned: Constrained 3D CT Report Generation via Masked Diffusion](https://arxiv.org/abs/2611.38834) | 2026.11 | Arxiv | Plans three-state clinical findings and generates constrained CT reports via masking |
 | [Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs](https://arxiv.org/abs/2610.36671) | 2026.10 | Arxiv | Uses certificates to skip unnecessary visual processing during denoising |
 | [Multimodal Co-Generation With Continuous Bitstream Diffusion](https://arxiv.org/abs/2610.14349) | 2026.10 | Arxiv | Jointly generates text and images through continuous diffusion over binary codes |
 | [Intern Lumina U2: A Multi-Codebook Diffusion Large Language Model for Omni-Visual Understanding and Image Generation](https://arxiv.org/abs/2610.20818) | 2026.10 | Arxiv | Multi-codebook visual tokens |
 | [Beyond the Sequentiality Bottleneck: A Hybrid Diffusion-Autoregressive Framework for Efficient Multimodal Reasoning](https://arxiv.org/abs/2610.28584) | 2026.10 | Arxiv | Diffusion planner, AR executor |
 | [Trion-1: Unifying Language, Protein Sequence, and Structure with Diffusion Language Models](https://arxiv.org/abs/2610.31215) | 2026.10 | Arxiv | Unifies protein sequence, structure, and language in a diffusion model |
-| [Nemotron-Labs-Diffusion-Uni: Elastic Self-Refining Unified Diffusion LLM with Cross-Paradigm On-Policy Distillation](https://arxiv.org/abs/2610.36466) | 2026.10 | Arxiv | Uses cross-paradigm distillation to train a self-refining multimodal diffusion model |
+| [Nemotron-Labs-Diffusion-Uni: Elastic Self-Refining Unified Diffusion LLM with Cross-Paradigm On-Policy Distillation](https://arxiv.org/abs/2610.36466) | 2026.10 | ICLR | Uses cross-paradigm distillation to train a self-refining multimodal diffusion model |
 | [Full-duplex Spoken Language Modeling with Discrete Diffusion](https://arxiv.org/abs/2610.17780) | 2026.10 | Arxiv | Separates turn-taking from speech-conditioned text denoising in DiffusionGemma |
 | [LLaDA-Image: Building Strong Image Generators with Fully Open Training Recipes](https://arxiv.org/abs/2609.03796) | 2026.09 | Arxiv | Pairs a diffusion image generator with a frozen LLaDA understanding module |
 | [BiMoGen: Bidirectional Motion-Text Generation via Unified Masked Discrete Diffusion](https://arxiv.org/abs/2609.35407) | 2026.09 | NeurIPS | Jointly denoises motion and text tokens for bidirectional cross-modal generation |
 | [GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed](https://arxiv.org/abs/2609.39600) | 2026.09 | Arxiv | Uses blockwise denoising to predict precise visual grounding in parallel |
 | [Gestalt: Large Multimodal Interplay Model](https://arxiv.org/abs/2610.00576) | 2026.09 | Arxiv | Models interactions across modalities in a unified multimodal generator |
 | [Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding](https://arxiv.org/abs/2609.26638) | 2026.09 | Arxiv | Trains an image-conditioned OCR decoder jointly for causal and masked prediction |
-| [Does More Retrieved Evidence Help Visual Retrieval-Augmented Generation with Diffusion Language Models?](https://arxiv.org/abs/2608.07006) | 2026.08 | Arxiv | Finds indiscriminate visual retrieval can reduce diffusion answer quality |
+| [Narrate to Simulate: Trajectory-Language Diffusion for Multi-Agent Scenes](https://openreview.net/forum?id=mOPRJ6oPfF) | 2026.09 | ICLR | Jointly diffuses multi-agent trajectories, possession states, and event narrations |
+| [Bridging Semantic Reasoning and Geometric Refinement with Diffusion Language Models for Multimodal 3D Human Pose](https://openreview.net/forum?id=PfWQktVdYn) | 2026.09 | ICLR | Evaluates textual joint coordinates alongside LLaDA-based continuous pose refinement |
+| [Adaptive Curriculum Learning for Multimodal Diffusion Language Models in Biology](https://openreview.net/forum?id=oHy35TjgKe) | 2026.09 | ICLR | Allocates modality-specific corruption and training routes with adaptive curricula |
+| [Does More Retrieved Evidence Help Visual Retrieval-Augmented Generation with Diffusion Language Models?](https://arxiv.org/abs/2608.07006) | 2026.08 | AAAI | Finds indiscriminate visual retrieval can reduce diffusion answer quality |
 | [Concurrent Image Understanding and Generation: Self-Correcting Coupled Markov Jump Processes](https://arxiv.org/abs/2607.13188) | 2026.07 | NeurIPS | Couples image and text denoising through confidence-dependent transitions |
 | [UAT: Unified Audio-Text Diffusion for Audio Generation, Editing, and Captioning](https://arxiv.org/abs/2606.04939) | 2026.06 | Arxiv | Uses a unified diffusion framework for audio generation, editing, and captioning |
 | [Efficient Reinforcement for Visual-Textual Thinking with Discrete Diffusion Model](https://arxiv.org/abs/2606.14792) | 2026.06 | Arxiv | Reinforcement-learns interleaved visual and textual reasoning with discrete diffusion |
-| [PerceptionDLM: Parallel Region Perception with Multimodal Diffusion Language Models](https://arxiv.org/abs/2606.19534) | 2026.06 | Arxiv | Predicts multiple grounded image regions in parallel with structured attention |
+| [PerceptionDLM: Parallel Region Perception with Multimodal Diffusion Language Models](https://arxiv.org/abs/2606.19534) | 2026.06 | ICLR | Predicts multiple grounded image regions in parallel with structured attention |
 | [LLaDA2.0-Uni: Unifying Multimodal Understanding and Generation](https://arxiv.org/abs/2604.20796) | 2026.04 | Arxiv | Combines block diffusion and quantized visual tokens for multimodal generation |
 | [Fast-dVLM: Efficient Block-Diffusion VLM via Direct Conversion from Autoregressive VLM](https://arxiv.org/abs/2604.06832) | 2026.04 | Arxiv | Converts autoregressive vision–language models into cache-compatible block diffusion models |
 | [BARD: Bridging AutoRegressive and Diffusion Vision-Language Models via Highly Efficient Progressive Block Merging and Stage-Wise Distillation](https://arxiv.org/abs/2604.16514) | 2026.04 | Arxiv | Adapts autoregressive vision–language models through progressive block merging and staged distillation |
 | [Omni-Diffusion: Unified Multimodal Understanding and Generation with Masked Discrete Diffusion](https://arxiv.org/abs/2603.06577) | 2026.03 | ICML | Uses masked discrete diffusion across text, speech, and image modalities |
-| [Dynin-Omni: Omnimodal Unified Large Diffusion Language Model](https://arxiv.org/abs/2604.00007) | 2026.03 | Arxiv | Uses one masked-token backbone across multiple input and output modalities |
+| [Dynin-Omni: Omnimodal Unified Large Diffusion Language Model](https://arxiv.org/abs/2604.00007) | 2026.03 | ICLR | Uses one masked-token backbone across multiple input and output modalities |
 | [LaViDa-R1: Advancing Reasoning for Unified Multimodal Diffusion Language Models](https://arxiv.org/abs/2602.14147) | 2026.02 | ICML | Post-trains a unified multimodal diffusion model for reasoning with reinforcement learning |
 | [Analyzing Diffusion and Autoregressive VLMs in Multimodal Embedding Space](https://arxiv.org/abs/2602.06056) | 2026.01 | Arxiv | Compares embedding representations learned by autoregressive and diffusion vision–language models |
 | [DIFFA-2: A Practical Diffusion Large Language Model for General Audio Understanding](https://arxiv.org/abs/2601.23161) | 2026.01 | ACL Findings | Adapts a diffusion language backbone for general audio understanding |
@@ -859,6 +995,8 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [SKETCH-AND-ACT: Rethinking Planning for Diffusion Language Agents](https://arxiv.org/abs/2612.21593) | 2026.12 | Arxiv | Binds shared plan variables using execution observations in embodied environments |
+| [Safe Tool Calls under Hidden Facts and Uncertain Intent](https://arxiv.org/abs/2612.06620) | 2026.12 | Arxiv | Constrains tool-call decoding to actions safe under unresolved facts |
 | [Plan-and-Patch: Diffusion Language Models for Agentic Planning](https://arxiv.org/abs/2610.10786) | 2026.10 | NeurIPS Workshop | Agentic plan repair |
 | [Masked Diffusion Language Agents for Tool-Integrated Chemical Reasoning](https://arxiv.org/abs/2610.13330) | 2026.10 | NeurIPS | Tool-integrated chemical reasoning |
 | [Only What You've Signed up For: Secure Workflows with Constrained Diffusion Agents](https://arxiv.org/abs/2610.15177) | 2026.10 | Arxiv | Enforces task-specific security policies within diffusion agent denoising |
@@ -881,32 +1019,46 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 8.1 Theory & Analysis
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
+| [A Shared Causal Interface for Variable Binding Across Language Model Architectures](https://arxiv.org/abs/2612.32943) | 2026.12 | Arxiv | Tests shared causal variable-binding interfaces across autoregressive and masked diffusion models |
+| [When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving](https://arxiv.org/abs/2612.29041) | 2026.12 | Arxiv | Diagnoses batch-dependent decoding changes from stopping and expert computation |
+| [Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair](https://arxiv.org/abs/2612.28808) | 2026.12 | ICLR | Measures how correlated local repair trajectories limit distinct answer coverage |
+| [Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models](https://arxiv.org/abs/2612.26432) | 2026.12 | Arxiv | Tests auxiliary graph supervision against shortcut learning in small DLMs |
+| [When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE](https://arxiv.org/abs/2612.19754) | 2026.12 | Arxiv | Diagnoses serving bottlenecks and verifier limits in hybrid block-diffusion MoE models |
+| [From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models](https://arxiv.org/abs/2612.14222) | 2026.12 | Arxiv | Separates prediction and selection errors to explain model-scheduler interactions |
+| [The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse](https://arxiv.org/abs/2612.13531) | 2026.12 | Arxiv | Diagnoses cross-block reversal failures and introduces training views with folded context |
+| [Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds](https://arxiv.org/abs/2612.09773) | 2026.12 | AAAI | Bounds parallel denoising rounds using dependency depth and cut capacity |
+| [The Canvas Reads the Tail: Diagnosing and Fixing Stopping in Masked-Diffusion VLMs for Table-to-LaTeX](https://arxiv.org/abs/2612.08794) | 2026.12 | Arxiv | Measures canvas-dependent termination bias before denoising and under tail-length interventions |
+| [Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models](https://arxiv.org/abs/2612.07723) | 2026.12 | NeurIPS Workshop | Separates masking-rate, token-weight variance, and signal effects with matched controls |
+| [Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models](https://arxiv.org/abs/2612.06600) | 2026.12 | Arxiv | Decomposes parallel decoding loss into coordination and conditioning gaps |
+| [STORK: STeps Or Reduced-precision Kernels?](https://arxiv.org/abs/2612.02199) | 2026.12 | Arxiv | Analyzes schedule sensitivity under approximate denoisers and reduced-precision sampling |
 | [Beyond Autoregression: Diffusion Language Model is All Analog In-Memory Computing Need](https://arxiv.org/abs/2611.32223) | 2026.11 | Arxiv | Measures diffusion robustness to weight noise in analog in-memory computing |
 | [Masked diffusion as random sequential adsorption: an exactly solvable model for parallel decoding](https://arxiv.org/abs/2611.07845) | 2026.11 | Arxiv | Statistical mechanics of decoding |
 | [Schedule-Calibrated Commitment Order in Blockwise Masked Diffusion Language Models](https://arxiv.org/abs/2611.15234) | 2026.11 | Arxiv | Commitment order analysis |
 | [Fast at the Frontier, Wrong at the Fallback: A Commit-Level Analysis of Threshold Decoding in Diffusion Language Models](https://arxiv.org/abs/2611.20693) | 2026.11 | Arxiv | Commit-level error analysis |
 | [The Price of Not Planning: Parallel Sampling Depth Peaks at the Reconstruction Threshold](https://arxiv.org/abs/2611.21285) | 2026.11 | Arxiv | Parallel decoding depth bounds |
-| [Auditing Post-Training Unlearning in Diffusion Language Models using Sparse Autoencoders](https://arxiv.org/abs/2611.27652) | 2026.11 | Arxiv | Audits unlearning through sparse autoencoder features across denoising stages |
+| [Auditing Post-Training Unlearning in Diffusion Language Models using Sparse Autoencoders](https://arxiv.org/abs/2611.27652) | 2026.11 | NeurIPS Workshop | Audits unlearning through sparse autoencoder features across denoising stages |
 | [Open CDLM: A Benchmark and Library for Continuous Diffusion Language Models](https://arxiv.org/abs/2611.27536) | 2026.11 | Arxiv | Provides a library and sample-distribution benchmark for continuous diffusion text generation |
 | [Interaction Retention and Output-Likelihood Training in Parallel Sampling](https://arxiv.org/abs/2611.28858) | 2026.11 | Arxiv | Parallel sampling interactions |
-| [The Answer Is Not the State: Trajectory-Level Corrigibility in Diffusion Language Models](https://arxiv.org/abs/2611.29937) | 2026.11 | Arxiv | Finds earlier rationales can restore outdated answers after new evidence |
+| [The Answer Is Not the State: Trajectory-Level Corrigibility in Diffusion Language Models](https://arxiv.org/abs/2611.29937) | 2026.11 | ICLR | Finds earlier rationales can restore outdated answers after new evidence |
 | [How Much Dependency Can a Marginal Rule See? Total Correlation in Diffusion LM Parallel Decoding](https://arxiv.org/abs/2611.31990) | 2026.11 | NeurIPS Workshop | Quantifies dependencies lost by parallel marginal sampling using conditional total correlation |
-| [The Activity Geometry of Discrete Generative Sampling](https://arxiv.org/abs/2611.32380) | 2026.11 | Arxiv | Sampler coupling geometry |
+| [The Activity Geometry of Discrete Generative Sampling](https://arxiv.org/abs/2611.32380) | 2026.11 | ICLR | Sampler coupling geometry |
 | [Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models](https://arxiv.org/abs/2611.33823) | 2026.11 | Arxiv | Tests when dependency-aware scheduling improves parallel decoding accuracy |
 | [A Minimal Masked Diffusion Language Model as an Associative Memory](https://arxiv.org/abs/2611.36479) | 2026.11 | Arxiv | Models a minimal masked denoiser as a tractable associative memory |
-| [Diffusion Large Language Models as Judges: Accuracy, Latency and Biases](https://arxiv.org/abs/2611.36705) | 2026.11 | Arxiv | Benchmarks judge accuracy, latency, and bias across model paradigms |
+| [Diffusion Large Language Models as Judges: Accuracy, Latency and Biases](https://arxiv.org/abs/2611.36705) | 2026.11 | EACL | Benchmarks judge accuracy, latency, and bias across model paradigms |
 | [Transferable Structural Priors in Continuous Diffusion Language Models](https://aclanthology.org/2026.aacl-short.54/) | 2026.11 | AACL | Diagnoses structured generation errors and traces transferable long-range attention |
+| [Sampler Drift and Learning Error in Self-Distilled Masked Diffusion Language Models](https://arxiv.org/abs/2611.39463) | 2026.11 | Arxiv | Separates sampler-induced distribution drift from learning error in self-distillation |
+| [Logical Equivariance in Diffusion Language Models](https://arxiv.org/abs/2611.39068) | 2026.11 | Arxiv | Measures logical equivariance across equivalent formulations in diffusion language reasoning |
 | [Two Clocks in Diffusion MLLMs: When Answers Stabilize Before Rationales Unfold](https://arxiv.org/abs/2610.00953) | 2026.10 | Arxiv | Multimodal commitment analysis |
 | [Temporally-Resolved Token Attribution Reveals the Generation Dynamics of Diffusion Language Models](https://arxiv.org/abs/2610.01177) | 2026.10 | Arxiv | Attributes token predictions to states across layers and denoising timesteps |
-| [SOL: Measuring Gaps between Text Distributions by Double Sliced Wasserstein Metrics](https://arxiv.org/abs/2610.06513) | 2026.10 | NeurIPS Workshop | Measures distance between text distributions with double sliced Wasserstein metrics |
-| [Uniform Discrete Diffusion Models are Minimax Optimal for Estimating Distributions with Small Effective Support Size](https://arxiv.org/abs/2610.07655) | 2026.10 | Arxiv | Uniform-diffusion minimax theory |
+| [SOL: Measuring Gaps between Text Distributions by Double Sliced Wasserstein Metrics](https://arxiv.org/abs/2610.06513) | 2026.10 | ICLR | Measures distance between text distributions with double sliced Wasserstein metrics |
+| [Uniform Discrete Diffusion Models are Minimax Optimal for Estimating Distributions with Small Effective Support Size](https://arxiv.org/abs/2610.07655) | 2026.10 | ICLR | Uniform-diffusion minimax theory |
 | [Disentangling Paradigm, Identifier, and Decoding in Generative Retrieval](https://arxiv.org/abs/2610.08716) | 2026.10 | Arxiv | Controlled retrieval comparison |
-| [The Lattice of Transition Laws](https://arxiv.org/abs/2610.11216) | 2026.10 | Arxiv | Organizes diffusion and autoregression within a lattice of transition laws |
+| [The Lattice of Transition Laws](https://arxiv.org/abs/2610.11216) | 2026.10 | ICLR | Organizes diffusion and autoregression within a lattice of transition laws |
 | [Randomization Beyond Deterministic Adaptivity in Parallel Sampling](https://arxiv.org/abs/2610.03335) | 2026.10 | Arxiv | Randomized reveal schedules |
-| [Transformer-Based Masked Diffusion Models Provably Learn Distributions with Latent Structure](https://arxiv.org/abs/2610.12544) | 2026.10 | Arxiv | Proves learning guarantees for transformer denoisers on distributions with latent structure |
+| [Transformer-Based Masked Diffusion Models Provably Learn Distributions with Latent Structure](https://arxiv.org/abs/2610.12544) | 2026.10 | ICLR | Proves learning guarantees for transformer denoisers on distributions with latent structure |
 | [Can Language Models Learn While They Think? Testing Gradient Adaptation Across Architectures](https://arxiv.org/abs/2610.33025) | 2026.10 | Arxiv | Test-time adaptation analysis |
 | [Rate-Resolved Text Evaluation with Masked Diffusion Language Models](https://arxiv.org/abs/2610.15667) | 2026.10 | Arxiv | Varies the masking rate to diagnose text evaluation behavior |
-| [Label Collapse in Diffusion Language Model In-Context Learning](https://arxiv.org/abs/2610.16839) | 2026.10 | NeurIPS Workshop | In-context label collapse |
+| [Label Collapse in Diffusion Language Model In-Context Learning](https://arxiv.org/abs/2610.16839) | 2026.10 | ICLR | In-context label collapse |
 | [Revisiting the 16x Pretraining Compute Gap between Diffusion and Autoregressive Language Models](https://arxiv.org/abs/2610.17590) | 2026.10 | Arxiv | Pretraining scaling laws |
 | [Energy Consumption Analysis of Discrete Diffusion and Autoregressive Language Models](https://arxiv.org/abs/2610.19855) | 2026.10 | GreenSys Workshop | Compares token-level energy costs for discrete diffusion and autoregressive inference |
 | [Diffusion Language Models as Open Quantum Systems](https://arxiv.org/abs/2610.21672) | 2026.10 | Arxiv | Represents discrete language diffusion dynamics using an open quantum system framework |
@@ -914,7 +1066,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Who Gets Unmasked? Sampler-Induced Bias in Diffusion Language Models](https://arxiv.org/abs/2610.24795) | 2026.10 | Arxiv | Shows that the token commitment order can alter generated demographic representation |
 | [Diffusion Language Models Change Speed Across Tasks and Languages](https://arxiv.org/abs/2610.25835) | 2026.10 | Arxiv | Cross-language speed analysis |
 | [Beyond Model Weights: Sampling-Dependent Fairness in Diffusion Language Models](https://arxiv.org/abs/2610.27584) | 2026.10 | Arxiv | Measures how sampler settings change diffusion model fairness rankings |
-| [Factual Access States in Diffusion Language Models: From Mechanism to Knowledge Editing and Retrieval](https://arxiv.org/abs/2610.27580) | 2026.10 | Arxiv | Traces factual recall to early interactions between entity and relation representations |
+| [Factual Access States in Diffusion Language Models: From Mechanism to Knowledge Editing and Retrieval](https://arxiv.org/abs/2610.27580) | 2026.10 | ICLR | Traces factual recall to early interactions between entity and relation representations |
 | [A Diagnostic Study of Faithfulness in Diffusion Language Models for Table-to-Text Generation](https://arxiv.org/abs/2610.29602) | 2026.10 | Arxiv | Diagnoses table-to-text errors against highlighted source cells |
 | [Harmful Responses Are Jailbreak Templates: Transferring Autoregressive Jailbreaks to Diffusion Language Models](https://arxiv.org/abs/2610.31331) | 2026.10 | Arxiv | Evaluates how adversarial prompts transfer between autoregressive and masked diffusion models |
 | [Speculative Diffusion is a Tale of Two Tradeoffs](https://arxiv.org/abs/2610.31819) | 2026.10 | Arxiv | Drafting and acceptance trade-offs |
@@ -926,7 +1078,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Reliability Challenges in Diffusion Vision-Language Models](https://arxiv.org/abs/2609.01318) | 2026.09 | EMNLP | Benchmarks visual hallucination and bias across diffusion vision–language models |
 | [Evaluating Losslessness in Speculative Decoding Under Finite-Precision Inference](https://arxiv.org/abs/2609.15504) | 2026.09 | Arxiv | Tests speculative decoding losslessness under finite-precision inference |
 | [What does FFN compression change downstream? Same-state causal restoration in diffusion language models](https://arxiv.org/abs/2609.31685) | 2026.09 | Arxiv | Restores uncompressed feed-forward layers on matched states to isolate trajectory effects |
-| [Parallelism, critical windows, and separations among diffusion language models](https://arxiv.org/abs/2609.20539) | 2026.09 | Arxiv | Derives parallelism limits and critical windows for discrete diffusion generation |
+| [Parallelism, critical windows, and separations among diffusion language models](https://arxiv.org/abs/2609.20539) | 2026.09 | ICLR | Derives parallelism limits and critical windows for discrete diffusion generation |
 | [Limits of Confidence in Diffusion](https://arxiv.org/abs/2609.20581) | 2026.09 | Arxiv | Derives conditional independence requirements for confidence-based parallel token updates |
 | [Schedule optimization for tau-leaping in masked discrete diffusion](https://arxiv.org/abs/2609.21960) | 2026.09 | Arxiv | Optimizes tau-leaping schedules to reduce factorization error at fixed cost |
 | [Optimizers for Diffusion Models: A Controlled Benchmark](https://arxiv.org/abs/2609.23055) | 2026.09 | Arxiv | Compares optimizers under controlled conditions across four diffusion formulations |
@@ -939,16 +1091,30 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Why Deterministic PRM Guidance Underperforms in Discrete Diffusion Reasoning](https://arxiv.org/abs/2609.35472) | 2026.09 | NeurIPS | Compares deterministic process-reward guidance with alternatives at matched compute |
 | [A Heckler in the Hidden State: Correctness Signals in Diffusion Language Models](https://arxiv.org/abs/2609.36783) | 2026.09 | Arxiv | Probes whether hidden states encode code correctness during denoising |
 | [How Should Diffusion Language Models Edit Code?](https://arxiv.org/abs/2609.38257) | 2026.09 | Arxiv | Compares four masked diffusion editing interfaces on code revision |
-| [Ceiling-Clipped Acceptance Histograms Indicate Stranded Speed-up in Block-Diffusion Speculative Decoding](https://arxiv.org/abs/2608.30427) | 2026.08 | Arxiv | Diagnoses unused speedup from acceptance histograms clipped at draft length |
+| [Revision Provably Reduces Sequential Computation in Diffusion Language Models](https://arxiv.org/abs/2612.19053) | 2026.09 | ICLR | Proves that token revision asymptotically reduces sequential diffusion decoding rounds |
+| [Soft Confidence Order in Masked Diffusion: Quality–Diversity Trade-offs Across Models](https://openreview.net/forum?id=GAcUNDlz0s) | 2026.09 | ICLR | Isolates confidence-weighted token selection and measures quality-diversity trade-offs |
+| [Causal Inductive Biases for In-Context Learning in Diffusion Language Models](https://openreview.net/forum?id=YpfP25KOnB) | 2026.09 | ICLR | Tests positional corruption biases for in-context learning in diffusion transformers |
+| [Unmasking Nondeterminism in Masked Diffusion Language Models](https://openreview.net/forum?id=dpHxvmkB39) | 2026.09 | ICLR | Traces transient decoding forks caused by position-selection nondeterminism |
+| [Diagnosing Inefficient Training of Diffusion Language Models](https://openreview.net/forum?id=DZzSJxqJKA) | 2026.09 | ICLR | Attributes the diffusion training efficiency gap to learned feature conditioning |
+| ["Benign-Shifted Compliance": A Mechanistic Insight into Safety Behaviors of Diffusion Language Models under Adversarial Prefixes](https://openreview.net/forum?id=Uu1fbKxEAb) | 2026.09 | ICLR | Analyzes benign-shifted compliance and early refusal representations under adversarial prefixes |
+| [Reveal Policies in Diffusion Language Models](https://openreview.net/forum?id=bSBPmfUHt1) | 2026.09 | ICLR | Characterizes reachable answer distributions under causal token-reveal policies |
+| [Parallel Unmasking under Unknown Dependence: Exact Minimax Batching](https://openreview.net/forum?id=0mS7hxLdqQ) | 2026.09 | ICLR | Characterizes minimax unmasking batch sizes under unknown token dependencies |
+| [Does the Denoising Trajectory Reveal the Source of Uncertainty in Diffusion Language Models?](https://openreview.net/forum?id=EhvRgyoKgC) | 2026.09 | ICLR | Studies ambiguity and knowledge uncertainty using denoising-trajectory distributions |
+| [Broadcast, Reinforce, Repeat: Attention Dynamics Behind Repetition Collapse in Diffusion Language Model Forecasting](https://openreview.net/forum?id=lHBkoPg6K4) | 2026.09 | ICLR | Analyzes attention-driven repetition collapse in LLaDA and Dream forecasts |
+| [ARA: Asynchronous Restoration Attribution for Attention Heads in Diffusion Language Models](https://openreview.net/forum?id=faABsoUN7r) | 2026.09 | ICLR | Attributes attention-head importance along asynchronous context restoration paths |
+| [DUEL: Exact Likelihood for Masked Diffusion Reveals Improved Pre-Training Scaling Laws](https://openreview.net/forum?id=hkyBDlvrLe) | 2026.09 | ICLR | Computes exact deterministic-sampler likelihoods to reassess diffusion pretraining scaling |
+| [One Trajectory Can Be Enough with Wise Step Selection for Semantic Uncertainty Quantification in Large Language Diffusion Models](https://openreview.net/forum?id=eFuG7pSeey) | 2026.09 | ICLR | Selects denoising steps that approximate independent generations for semantic uncertainty |
+| [Ceiling-Clipped Acceptance Histograms Indicate Stranded Speed-up in Block-Diffusion Speculative Decoding](https://arxiv.org/abs/2608.30427) | 2026.08 | TMLR | Diagnoses unused speedup from acceptance histograms clipped at draft length |
 | [Answer First, Reason Later: When Commitment Order Costs Accuracy in Diffusion Language Models](https://arxiv.org/abs/2608.05687) | 2026.08 | Arxiv | Tests when committing answers before reasoning reduces accuracy |
 | [Lost in Interpolation: Why Predictive Feedback Fails in Diffusion Language Models](https://arxiv.org/abs/2608.06529) | 2026.08 | Arxiv | Replaces linear predictive feedback with spherical aggregation of candidate embeddings |
 | [Scaling Inherently Interpretable Language Models](https://arxiv.org/abs/2608.07594) | 2026.08 | Arxiv | Studies how inherent interpretability scales in language models |
 | [Unsure but Certain: Uncovering the Representation-Confidence Gap in Diffusion Language Models](https://arxiv.org/abs/2608.08791) | 2026.08 | Arxiv | Probes reliability signals hidden from diffusion models' final token confidence |
 | [Minimax Optimality of Score-Entropy Discrete Diffusion](https://arxiv.org/abs/2608.20635) | 2026.08 | Arxiv | Derives minimax optimality results for masking and uniform discrete diffusion |
 | [Conditional Total Correlation and the Serial Depth of Adaptive Parallel Sampling](https://arxiv.org/abs/2608.25505) | 2026.08 | Arxiv | Uses conditional total correlation to bound adaptive parallel decoding rounds |
-| [Separating quantum circuits from classical LLMs](https://arxiv.org/abs/2608.03962) | 2026.08 | Arxiv | Proves complexity separations for quantum circuits and classical language models |
+| [Separating quantum circuits from classical LLMs](https://arxiv.org/abs/2608.03962) | 2026.08 | ICLR | Proves complexity separations for quantum circuits and classical language models |
 | [Beyond Parallel Blindness: Information Floors and Model Gaps in Block Drafting](https://arxiv.org/abs/2608.27339) | 2026.08 | Arxiv | Separates missing path information from model errors in block drafting |
-| [LLaDA MoE v2: Scaling Mixture-of-Experts Diffusion Language Models](https://arxiv.org/abs/2608.03457) | 2026.08 | Arxiv | Measures how compute allocation and expert-pool design scale in MoE diffusion |
+| [LLaDA MoE v2: Scaling Mixture-of-Experts Diffusion Language Models](https://arxiv.org/abs/2608.03457) | 2026.08 | ICLR | Measures how compute allocation and expert-pool design scale in MoE diffusion |
+| [Ermine: Neural Differential Scaling Laws for Diffusion Language Models](https://openreview.net/forum?id=xowZZM2XqB) | 2026.08 | ICLR | Derives timestep-dependent capacity and data scaling laws for diffusion LMs |
 | [Where Quality Breaks in Compressed Short-Text Generation: Staged Bottleneck Localization](https://arxiv.org/abs/2607.24176) | 2026.07 | FRUCT | Separates compression and generation errors in a controlled short-text pipeline; [project](https://aogavrilov.com/publications/where-quality-breaks/) |
 | [Low Perplexity is Repetition: A One-Dimensional Self-Conditioning Attractor in Continuous Diffusion LMs](https://arxiv.org/abs/2607.00588) | 2026.07 | Arxiv | Links repetitive continuous diffusion outputs to a self-conditioning attractor |
 | [Subliminal Clocks: Latent Time Modelling in Diffusion Language Models](https://arxiv.org/abs/2607.01774) | 2026.07 | EMNLP | Probes representations of denoising time in diffusion model residual streams |
@@ -974,7 +1140,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Language Diffusion Models are Associative Memories Capable of Retrieving Unseen Data](https://arxiv.org/abs/2604.26841) | 2026.04 | EMNLP | Characterizes language diffusion as associative memory that can retrieve unseen data |
 | [TrustDLM: Benchmarking Trustworthiness in Diffusion Language Models](https://arxiv.org/abs/2606.00023) | 2026.04 | EMNLP | Benchmarks safety, privacy, and fairness across diffusion decoding settings |
 | [Efficient Self-Evaluation for Diffusion Language Models via Sequence Regeneration](https://arxiv.org/abs/2603.02760) | 2026.03 | ACL | Estimates sequence likelihood and uncertainty from token regeneration probabilities |
-| [Confidence-Based Decoding is Provably Efficient for Diffusion Language Models](https://arxiv.org/abs/2603.22248) | 2026.03 | Arxiv | Proves efficiency guarantees for entropy-based parallel token unmasking |
+| [Confidence-Based Decoding is Provably Efficient for Diffusion Language Models](https://arxiv.org/abs/2603.22248) | 2026.03 | NeurIPS | Proves efficiency guarantees for entropy-based parallel token unmasking |
 | [Characterizing Memorization in Diffusion Language Models: Generalized Extraction and Sampling Effects](https://arxiv.org/abs/2603.02333) | 2026.03 | NeurIPS | Characterizes how sampling choices affect memorization in diffusion language models |
 | [Skip to the Good Part: Representation Structure & Inference-Time Layer Skipping in Diffusion vs. Autoregressive LLMs](https://arxiv.org/abs/2603.07475) | 2026.03 | Arxiv | Measures representation redundancy and tests skipping early denoiser layers |
 | [Autoregressive vs. Masked Diffusion Language Models: A Controlled Comparison](https://arxiv.org/abs/2603.22075) | 2026.03 | Arxiv | Compares autoregressive and masked diffusion language models under controlled settings |
@@ -1005,17 +1171,29 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 ### 8.2 Guidance & Downstream Applications
 | Paper Title | Year | Venue | Remark |
 | :--- | :---: | :---: | :--- |
-| [Online Class Posteriors for Interpretable and Controllable Discrete Diffusion](https://arxiv.org/abs/2611.03454) | 2026.11 | Arxiv | Tracks class posteriors online to guide conditional discrete diffusion |
+| [Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models](https://arxiv.org/abs/2612.28745) | 2026.12 | Arxiv | Monitors masked and completed hidden states with two safety probes |
+| [Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness](https://arxiv.org/abs/2612.28946) | 2026.12 | Arxiv | Detects hallucination from sparse commitments and late masked-token entropy |
+| [Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models](https://arxiv.org/abs/2612.26721) | 2026.12 | Arxiv | Cascades masked code repair with test-gated edits and full rewrites |
+| [Towards Membership Inference on the Pretraining Data of Diffusion Language Models](https://arxiv.org/abs/2612.16080) | 2026.12 | AAAI | Detects pretraining membership from spatiotemporal diffusion token preferences |
+| [Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models](https://arxiv.org/abs/2612.13589) | 2026.12 | Arxiv | Uses late-stage factual evidence to guide search over alternative denoising trajectories |
+| [Where, When, and How to Steer Diffusion Language Models](https://arxiv.org/abs/2612.11158) | 2026.12 | Arxiv | Compares token regions, denoising steps, and directions for activation steering |
+| [Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space](https://arxiv.org/abs/2612.05484) | 2026.12 | Arxiv | Extracts refusal directions at masked decoding positions for safety interventions |
+| [Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation](https://arxiv.org/abs/2612.03629) | 2026.12 | Arxiv | Generates persona-conditioned counterspeech using discrete Markov diffusion and latent style codes |
+| [Additive write-time verification corrects early-committed visual errors](https://arxiv.org/abs/2612.04227) | 2026.12 | Arxiv | Verifies emerging visual claims before errors propagate through diffusion decoding |
+| [Looking Back to Forget: Self-Anchored Unlearning Along the Generation Trajectory of Diffusion Language Models](https://arxiv.org/abs/2612.02055) | 2026.12 | Arxiv | Unlearns along anchored denoising trajectories with ordered preference optimization |
+| [AdaDual: Adaptive Dual Guidance for Constrained Discrete Diffusion](https://arxiv.org/abs/2612.00816) | 2026.12 | Arxiv | Adapts discrete diffusion guidance through a state-dependent constraint-cost budget |
+| [Online Class Posteriors for Interpretable and Controllable Discrete Diffusion](https://arxiv.org/abs/2611.03454) | 2026.11 | ICLR | Tracks class posteriors online to guide conditional discrete diffusion |
 | [Training-Free Character-Length Control in Summarization with Diffusion Language Models](https://arxiv.org/abs/2611.06371) | 2026.11 | EMNLP | Adjusts masked canvas size to control summary length in characters |
 | [Beyond the Prompt: Leveraging Pre-Decoding States for Jailbreak Detection in dLLMs](https://arxiv.org/abs/2611.10258) | 2026.11 | NeurIPS | Detects jailbreak attempts from masked response states before decoding |
 | [Global Context Guidance for Diffusion Large Language Models](https://arxiv.org/abs/2611.10577) | 2026.11 | NeurIPS | Global context guidance |
 | [Token Commitment as a Control Surface for Steering Masked Diffusion Generation](https://arxiv.org/abs/2611.21669) | 2026.11 | Arxiv | Steers text by controlling token commitments and adaptively allocating guidance |
 | [StitchRAG: Constructing Compact and Evidence-Preserving Contexts for RAG with Diffusion-Based Stitching](https://arxiv.org/abs/2611.22766) | 2026.11 | Arxiv | Compresses retrieved passages into evidence-preserving contexts using diffusion |
 | [TRAC: Efficient Diffusion Language Models for Machine Translation via Length-Aware Decoding](https://arxiv.org/abs/2611.25643) | 2026.11 | Arxiv | Machine translation, length control |
-| [Mitigating Backdoors in Masked Diffusion Language Models](https://arxiv.org/abs/2611.28640) | 2026.11 | Arxiv | Detects and removes backdoors from masked diffusion language models |
+| [Mitigating Backdoors in Masked Diffusion Language Models](https://arxiv.org/abs/2611.28640) | 2026.11 | ICLR | Detects and removes backdoors from masked diffusion language models |
 | [TAP: Policy Interfaces for Diffusion Language Models](https://arxiv.org/abs/2611.30406) | 2026.11 | EMNLP | Typed policy control |
 | [Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation](https://arxiv.org/abs/2611.37093) | 2026.11 | Arxiv | Preserves semantic item hierarchies with bidirectional inter-item masking and ordered IDs |
 | [Dgrammar: Efficient Constrained Decoding for DLMs](https://aclanthology.org/2026.aacl-long.225/) | 2026.11 | AACL | Repairs grammar violations in place during parallel diffusion decoding |
+| [TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport](https://arxiv.org/abs/2611.39168) | 2026.11 | ICLR | Watermarks jointly generated tokens using sparse multi-marginal optimal transport |
 | [Noise Out, Bias In: Targeted Bias Injection in Diffusion Language Models via Closed-Loop Activation Steering](https://arxiv.org/abs/2610.05894) | 2026.10 | Arxiv | Studies how intermediate diffusion states expose generations to targeted bias |
 | [Exploring the Design Space of Permutation Diffusion LLMs](https://arxiv.org/abs/2610.20635) | 2026.10 | Arxiv | Permutation diffusion, reranking |
 | [Understanding Unified VLMs: From Attention Probing to Guidance Tuning for Multimodal Generation](https://arxiv.org/abs/2610.15227) | 2026.10 | Arxiv | Tunes guidance in attention heads sensitive to multimodal conditioning |
@@ -1028,7 +1206,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Enhanced Masked Diffusion Unlearning](https://arxiv.org/abs/2610.25447) | 2026.10 | Arxiv | Improves masked diffusion unlearning with a frozen, fully masked response anchor |
 | [Guided Diffusion for Trustworthy Synthetic Text Generation](https://arxiv.org/abs/2610.27259) | 2026.10 | Arxiv | Privacy-preserving synthetic text |
 | [Self-Decomposing Diffusion for Code Generation](https://arxiv.org/abs/2610.27600) | 2026.10 | Arxiv | Decomposition for code generation |
-| [DConstrain: Compiling Context-Parameterized Transitions for Diffusion Language Model Constrained Decoding](https://arxiv.org/abs/2610.30920) | 2026.10 | Arxiv | Compiles output schemas into context-dependent transitions for constrained denoising |
+| [DConstrain: Compiling Context-Parameterized Transitions for Diffusion Language Model Constrained Decoding](https://arxiv.org/abs/2610.30920) | 2026.10 | ICLR | Compiles output schemas into context-dependent transitions for constrained denoising |
 | [Diffusion Language Models for Perplexity-Aware Black-Box Attacks](https://arxiv.org/abs/2610.31558) | 2026.10 | Arxiv | Evaluates black-box adversarial robustness using diffusion-generated prompts |
 | [DELA: Learning Controllable Edits for Diffusion Language Models](https://arxiv.org/abs/2610.32096) | 2026.10 | Arxiv | Controllable draft editing |
 | [Watermarking Diffusion Language Models with Learned Foresight and Balanced Bands](https://arxiv.org/abs/2610.32205) | 2026.10 | Arxiv | Learns vocabulary bands and effects of token choices for diffusion watermarking |
@@ -1039,16 +1217,24 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Decomposition-Guided Diffusion Language Models for Inertial Confinement Fusion Prediction](https://arxiv.org/abs/2609.07756) | 2026.09 | EMNLP Findings | Adapts LLaDA to forecast waveforms using decomposition-guided masked prediction |
 | [DenMark: Robust Semantic Watermarking for Diffusion Language Models](https://arxiv.org/abs/2609.14257) | 2026.09 | NeurIPS Workshop | Watermarks masked diffusion by injecting semantic signals during denoising |
 | [Efficient One-to-Many Translation with Joint Multi-Stream Diffusion](https://arxiv.org/abs/2609.16312) | 2026.09 | Arxiv | Jointly denoises multiple candidate translations in parallel streams |
-| [How to Guide Your Language Flow](https://arxiv.org/abs/2609.19356) | 2026.09 | Arxiv | Develops flow-matching guidance using insights from language-model training dynamics |
+| [How to Guide Your Language Flow](https://arxiv.org/abs/2609.19356) | 2026.09 | ICLR | Develops flow-matching guidance using insights from language-model training dynamics |
 | [The Temporal Tug-of-War: Visualizing and Detecting RAG Conflicts in Diffusion Models via Trajectory Variance](https://arxiv.org/abs/2609.31684) | 2026.09 | EMNLP Workshop | Uses variation along denoising trajectories to detect retrieval conflicts |
-| [LADDER: Graph-Guided Diffusion Language Models for Efficient Multi-Hop Reasoning](https://arxiv.org/abs/2609.24346) | 2026.09 | Arxiv | Uses graph retrieval to guide parallel diffusion decoding for multi-hop reasoning |
+| [LADDER: Graph-Guided Diffusion Language Models for Efficient Multi-Hop Reasoning](https://arxiv.org/abs/2609.24346) | 2026.09 | ICLR | Uses graph retrieval to guide parallel diffusion decoding for multi-hop reasoning |
 | [Constraints Are Graphs, Not Chains: Exact Decoding for Diffusion Language Models](https://arxiv.org/abs/2609.32900) | 2026.09 | Arxiv | Enforces finite-domain constraints with factor-graph inference at each denoising step |
 | [Safety Reconstructed: Generative Modeling via Masked Diffusion Builds Strong Safety Guardrails](https://arxiv.org/abs/2609.33634) | 2026.09 | NeurIPS | Classifies safety by comparing label-conditioned reconstruction scores over full sequences |
-| [TANGO: Watermarking Masked Diffusion Language Models in Token Pairs](https://arxiv.org/abs/2609.35224) | 2026.09 | Arxiv | Watermarks newly revealed tokens using nearby already unmasked tokens |
-| [Twist, Don't Tilt: Trajectory-Exact Constrained Decoding for Masked Diffusion Models](https://arxiv.org/abs/2609.35609) | 2026.09 | Arxiv | Derives trajectory corrections for exact constrained masked diffusion sampling |
-| [Grab a Coffee: Future-Aware Guidance for Discrete Diffusion with Compiled Objectives](https://arxiv.org/abs/2609.35924) | 2026.09 | Arxiv | Compiles objective functions for future-aware guidance during discrete denoising |
+| [TANGO: Watermarking Masked Diffusion Language Models in Token Pairs](https://arxiv.org/abs/2609.35224) | 2026.09 | ICLR | Watermarks newly revealed tokens using nearby already unmasked tokens |
+| [Twist, Don't Tilt: Trajectory-Exact Constrained Decoding for Masked Diffusion Models](https://arxiv.org/abs/2609.35609) | 2026.09 | ICLR | Derives trajectory corrections for exact constrained masked diffusion sampling |
+| [Grab a Coffee: Future-Aware Guidance for Discrete Diffusion with Compiled Objectives](https://arxiv.org/abs/2609.35924) | 2026.09 | ICLR | Compiles objective functions for future-aware guidance during discrete denoising |
 | [FastGuide: Accelerating Reward Guidance for Diffusion Large Language Models](https://arxiv.org/abs/2609.36202) | 2026.09 | Arxiv | Combines parallel and autoregressive decoding to reduce reward-guidance cost |
 | [HyperZip: Efficient Data Compression through Personalized Diffusion LLMs with Hypernetworks](https://arxiv.org/abs/2609.36357) | 2026.09 | Arxiv | Uses personalized diffusion language models for efficient lossless data compression |
+| [Error-Aware Flexible-Length Diffusion Language Model](https://openreview.net/forum?id=kBBg5ns9EU) | 2026.09 | ICLR | Learns realistic speech-recognition error corruption and diffusion text correction |
+| [OptDiff: Formulating Optimization Problems with Masked Diffusion Language Models](https://openreview.net/forum?id=lsd33efhiv) | 2026.09 | ICLR | Generates solver-ready optimization formulations through structured masked text prediction |
+| [Multi-Bit Watermarking for Discrete Diffusion Language Models via Bitwise Evidence Feedback](https://openreview.net/forum?id=Uh2vvMhjmA) | 2026.09 | ICLR | Embeds multi-bit watermarks with feedback from partially decoded tokens |
+| [JUMP: Efficient Membership Inference on Fine-Tuned Diffusion Language Models](https://openreview.net/forum?id=DedRNvfkYc) | 2026.09 | ICLR | Detects fine-tuning membership through uncertainty-guided joint mask probing |
+| [Conditioning-Aware Adaptive Noising for Factual and Edit-Sensitive Graph-to-Sequence Generation](https://openreview.net/forum?id=2Kk96rlMaz) | 2026.09 | ICLR | Modulates diffusion noise using graph-conditioned token support to improve factuality |
+| [SONAR: Spectral Diversity for Lost Reasoning Modes in Masked Diffusion LMs](https://openreview.net/forum?id=sb0KCgyAc0) | 2026.09 | ICLR | Steers diffusion samples with spectral diversity to recover reasoning modes |
+| [D-Miner: Extract Alignment Data from Masked Diffusion Language Models](https://openreview.net/forum?id=UUcPqCJLiM) | 2026.09 | ICLR | Extracts alignment data from masked models by steering hidden representations |
+| [$\mathcal{D}^2$-Monitor: $\mathcal{D}$ynamic Safety Monitoring for $\mathcal{D}$iffusion LLMs via Hesitation Signals](https://openreview.net/forum?id=kL5s1daacQ) | 2026.09 | ICLR | Escalates safety monitoring when intermediate denoising probes repeatedly hesitate |
 | [EchoChange: A Diffusion Language Model with Dual Pass Remasking for Factual Remote Sensing Disaster Change Captioning](https://arxiv.org/abs/2608.01856) | 2026.08 | Arxiv | Uses two remasking passes to caption changes in satellite imagery |
 | [Stoicheia: Character-Level Masked Diffusion for Ancient Greek Textual Restoration, Parsing, and Metrical Scansion](https://arxiv.org/abs/2608.07249) | 2026.08 | Arxiv | Uses character-level masked diffusion for Ancient Greek restoration, parsing, and scansion |
 | [Diffusion LLMs as Targets and Adversaries: Mechanistic Safety Exploits](https://arxiv.org/abs/2608.07430) | 2026.08 | Arxiv | Examines safety vulnerabilities when diffusion models face or generate adversarial inputs |
@@ -1063,6 +1249,7 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Weak Ties, Strong Signals: Efficient Training Data Detection in Diffusion LLMs via Independent Token Sampling](https://arxiv.org/abs/2609.22145) | 2026.08 | EMNLP Findings | Approximates joint training-data detection scores with independent token sampling |
 | [DiffPDE: Masked Diffusion Language Models as PDE Solver](https://arxiv.org/abs/2608.30532) | 2026.08 | EMNLP Findings | Uses masked diffusion and iterative reinforcement learning to repair PDE code |
 | [Beyond Token Positions: Safety Alignment Across Denoising Steps in Diffusion Language Models](https://arxiv.org/abs/2609.00495) | 2026.08 | EMNLP | Analyzes early refusal signals and uses them to guide safe commitment |
+| [DIGAA: Decoupling Information Gathering and Accurate Answering in Retrieval-Augmented Diffusion Language Models](https://openreview.net/forum?id=ZDx5RN3YOE) | 2026.08 | ICLR | Decouples broad knowledge retrieval from accurate answer generation in DLMs |
 | [Diffusion-GR2: Diffusion Generative Reasoning Re-ranker](https://arxiv.org/abs/2607.01170) | 2026.07 | Arxiv | Converts an autoregressive reasoning reranker into a block diffusion reranker |
 | [Discrete Diffusion Language Models for Interactive Radiology Report Drafting](https://arxiv.org/abs/2607.01436) | 2026.07 | Arxiv | Tests discrete diffusion for interactive drafting and revision of radiology reports |
 | [Constrained Decoding for Diffusion Language Models via Efficient Inference over Finite Automata](https://arxiv.org/abs/2607.07026) | 2026.07 | NeurIPS | Samples exactly from constrained mean-field posteriors using finite automata |
@@ -1081,13 +1268,16 @@ A comprehensive and structured list of research papers about **Large-Language-Di
 | [Self-Generated Error Training for Token Editing in Diffusion Language Models](https://arxiv.org/abs/2606.17175) | 2026.06 | Arxiv | Trains token editing on mistakes sampled from the model's own drafts |
 | [TAG-DLM: Diffusion Language Models for Text-Attributed Graph Learning](https://arxiv.org/abs/2606.31166) | 2026.06 | Arxiv | Combines graph message passing and text reasoning within masked diffusion |
 | [TRE: Training-Free Hallucination Detection for Diffusion Language Models](https://arxiv.org/abs/2607.22661) | 2026.06 | Arxiv | Estimates hallucination risk from token-level evidence during diffusion decoding |
+| [All you need to break LLMs are Black-Box, Adapting, Efficient, Transferable, Harmful, Applicable ... Attacks](https://arxiv.org/abs/2606.03647) | 2026.06 | ICLR | Trains masked diffusion attackers with iterative judge-based preference optimization |
 | [Chainwash: Multi-Step Rewriting Attacks on Diffusion Language Model Watermarks](https://arxiv.org/abs/2605.05503) | 2026.05 | Arxiv | Evaluates diffusion watermark robustness against repeated text rewriting |
 | [DiffRetriever: Parallel Representative Tokens for Retrieval with Diffusion Language Models](https://arxiv.org/abs/2605.07210) | 2026.05 | Arxiv | Builds retrieval embeddings from parallel predictions at representative masked positions |
 | [Guidance Is Not a Hyperparameter: Learning Dynamic Control in Diffusion Language Models](https://arxiv.org/abs/2605.07701) | 2026.05 | Arxiv | Reinforcement-learns dynamic classifier-free guidance scales during denoising |
-| [Steering Without Breaking: Mechanistically Informed Interventions for Discrete Diffusion Language Models](https://arxiv.org/abs/2605.10971) | 2026.05 | Arxiv | Uses sparse autoencoders to diagnose when attribute steering degrades generation |
+| [Steering Without Breaking: Mechanistically Informed Interventions for Discrete Diffusion Language Models](https://arxiv.org/abs/2605.10971) | 2026.05 | ICLR | Uses sparse autoencoders to diagnose when attribute steering degrades generation |
 | [Constrained Code Generation with Discrete Diffusion](https://arxiv.org/abs/2605.16829) | 2026.05 | NeurIPS | Enforces symbolic code constraints within discrete diffusion decoding |
 | [Prompt Compression in Diffusion Large Language Models: Evaluating LLMLingua-2 on LLaDA](https://arxiv.org/abs/2605.17932) | 2026.05 | IAIT | Tests whether LLMLingua-2 prompt compression transfers to LLaDA |
 | [Machine Unlearning for Masked Diffusion Language Models](https://arxiv.org/abs/2605.18253) | 2026.05 | Arxiv | Formulates machine unlearning for masked diffusion language models |
+| [BadDLM: Backdooring Diffusion Language Models with Diverse Targets](https://arxiv.org/abs/2605.09397) | 2026.05 | ICLR | Studies trigger-aware poisoning across concept, attribute, and alignment targets |
+| [GPO-V: Jailbreak Diffusion Vision Language Model by Global Probability Optimization](https://arxiv.org/abs/2605.07399) | 2026.05 | ICLR | Optimizes global denoising probabilities to evaluate diffusion VLM jailbreak vulnerability |
 | [Diffusion Language Models for Speech Recognition](https://arxiv.org/abs/2604.14001) | 2026.04 | Arxiv | Rescores speech recognition hypotheses using masked and uniform diffusion language models |
 | [Unlocking Prompt Infilling Capability for Diffusion Language Models](https://arxiv.org/abs/2604.03677) | 2026.04 | Arxiv | Masks prompts and responses jointly during fine-tuning to learn prompt infilling |
 | [DiffuMask: Diffusion Language Model for Token-level Prompt Pruning](https://arxiv.org/abs/2604.06627) | 2026.04 | Arxiv | Prunes examples and tokens from prompts through iterative mask prediction |
